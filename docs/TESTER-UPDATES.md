@@ -3,6 +3,34 @@
 Notes for the Founder's WhatsApp group of playtesters, newest first. One per release (version bump, APK or web deploy), written
 to the rule in CLAUDE.md ("Tester update notes"). Paste the block as it is; nothing here is posted by Claude.
 
+## 0.13.0 (APK and web, 2026-11-30)
+
+```
+*[Gloamline] [0.13.0] Updates, Major update: The Broadcast*
+*What's new*
+• Two commentators, Rosco and Imogen, call the whole match, more excited as it gets tense
+• The match screen shows both teams' five heroes at all times, with kills, items, health and the gold gap in each lane
+• Speed, Skip and the three views now live in a Menu button at the top
+• Tap a hero on the map for what they are doing now; tap the line-up for both teams
+• After the match: Watch replay with a timeline you can drag
+• The Report shows the game plan you used and how much it mattered
+*Hero changes*
+• The AI and the Coach now pick heroes only for their first or second lane, and the Coach names the lane
+• Embrel and Hegwin: a little weaker. Vellgrim: slightly weaker
+• Gravenstone and Corvane: slightly stronger
+*What to try*
+• Watch a full match from start to end and read the commentary
+• Check both line-ups during the match: can you read them easily?
+*Known issues*
+• Embrel is still strong in Top and weak in Mid
+• The map is unchanged; the new map comes in a later update
+*Where to find it*
+Match (play any game), the Report after it, the Draft (Coach)
+*How to update*
+Web: close the tab or app and reopen it, Settings shows the build number. Android: install the new APK file over the old one. Your save carries over.
+*Feedback:* Settings → "Copy feedback note" → paste it here.
+```
+
 ## 0.12.2 (APK and web, 2026-11-25)
 
 ```

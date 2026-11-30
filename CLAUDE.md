@@ -2,7 +2,7 @@
 
 Read this first. Last updated 2026-11-24 (SGT); written 2026-11-16 at the move from the claude.ai session to Claude Code. Verify "current state" against `git log` and `company/DECISIONS.md`; they are the source of truth.
 
-**Now (2026-11-25):** released 0.12.2 alpha (APK versionCode 20, `build/gloamline-0.12.2-alpha.apk`, and the web), the end of the Founder's ESMO-lessons queue Q0 to Q5 (`docs/design/ESMO-LESSONS.md`; section "ESMO-lessons queue" at the end of this file). Morning report `docs/MORNING-REPORT.md`; Founder decisions and parked items in `docs/PENDING-CONFIRMATION.md` (Q2 flags, Q4-9, Part B P1 to P7). Founder decision: the match map's bases go diagonal (P1, waits for his recordings).
+**Now (2026-11-30):** released 0.13.0 alpha "The Broadcast" (APK versionCode 21, `build/gloamline-0.13.0-alpha.apk`, and the web): the Match Day queue M0 to M8 and M1 (`docs/design/QUEUE-MATCH-DAY.md`) and the 0.12.3 balance (R1, R2; `docs/design/BALANCE-0.12.3.md`; R8 folded in, DECISIONS H-22). Golden hash `0f1579af...`. M9 (the river map) waits for the Founder's pick of d1, d2 or d3. Morning report `docs/MORNING-REPORT.md`; Founder decisions in `docs/PENDING-CONFIRMATION.md` (R2a, Embrel option D, map pick, panel rows).
 
 ## The project and the person
 
