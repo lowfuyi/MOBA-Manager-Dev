@@ -218,7 +218,14 @@ BROADCAST game cast:3, 65 lines, show 205 s, game 18:10
   a target and under the hard limit, as at 0.12.2). The fast gate also ALL GREEN on the release tree.
 - **APK:** `build/gloamline-0.13.0-alpha.apk`, 25.6 MB, versionCode 21, versionName 0.13.0-alpha. Signed with the debug key;
   apksigner verified it. Copied to `C:\Users\Fuyi\Downloads\gloamline-0.13.0-alpha.apk` (C: had 17 GB free).
-- **Web:** see the next commit (deploy and live checks).
+- **Web:** https://gloamline-playtest.vercel.app, build `0.13.0-alpha-web-0d983d5-20261130-1536`.
+  - Before the deploy, the browser flow passed on a local server (Chromium, Pixel 7 size): title, new club, skip the guide,
+    draft with the Coach (5 bans, 5 picks; "Coach suggests: Harkin in Bot" seen), a full match at x1, the Report. 0 errors.
+  - `vercel whoami` printed lowfuyi-1301.
+  - Live checks: `/build.txt` returns the build id; `x-robots-tag: noindex, nofollow, noarchive` is present; the title
+    screen shows "Version 0.13.0 alpha" with 0 errors.
+  - The arena frame times in that run (about 130 ms, software WebGL in a headless browser on this computer) are not a phone
+    reading.
 - **Tester note:** `docs/TESTER-UPDATES.md`, 0.13.0 (Major, "The Broadcast"). Saves carry over, because save compat passed.
 - **Not measured on a phone.**
 

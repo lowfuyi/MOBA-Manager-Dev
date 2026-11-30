@@ -48,3 +48,4 @@ One line per increment: time (SGT), what was done, gate result, commit. Founder'
 - 2026-11-30 20:05 SGT: R2 measurement (40,000 games a format): every band in band, matchup table regenerated. R2 closed. M1 band proof running.
 - 2026-11-30 22:45 SGT: M1 per-player gold (proofs a and b identical). Fast gate ALL GREEN. Next R8 (0.12.3).
 - 2026-11-30 23:40 SGT: release 0.13.0 alpha (code 21, R8 folded in): full gate exit 0, APK to Downloads, tester note, morning report.
+- 2026-12-01 00:10 SGT: web 0.13.0 deployed and checked (build id, noindex, title). Release backup on E:.
