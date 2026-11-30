@@ -43,4 +43,26 @@ Parked: not in the Founder's list of 2026-11-30 (DECISIONS H-17). R1: +4.7 point
 
 ## The 40,000-game measurement
 
-(added when the run finishes)
+Hero by lane, 40,000 equal-team games a format (120,000 in all, real AI drafts, 0 failed chunks), after R2c and R2b:
+
+| Hero | Main lane | Second lane |
+|---|---|---|
+| Embrel | Mid 41.5 (37,039 games) | Top 59.4 (15,867) |
+| Hegwin | Top 47.7 (17,356) | Mid 56.7 (8,813) |
+| Vellgrim | Top 45.8 (30,111) | Support 56.4 (12,636) |
+| Gravenstone | Jungle 50.2 (24,521) | Top 44.5 (14,664) |
+| Corvane | Support 55.4 (35,533) | Jungle 43.7 (13,346) |
+
+The 8,000-game numbers above hold within about 1 point. Of the 57 hero-and-lane pairs with at least 1,000 games, 13 are
+outside 45 to 55. Main lanes outside the band: Embrel Mid 41.5 (to the Founder, option D), Tanglewick Support 42.1 and
+Quillith Jungle 44.1 (not in R2's scope), Corvane Support 55.4 (0.4 over; standard error about 0.3). Second lanes outside:
+Embrel Top 59.4, Tanglewick Mid 58.5, Quillith Mid 58.3, Hegwin Mid 56.7, Vellgrim Support 56.4, Gravenstone Top 44.5,
+Dusken Jungle 44.6, Corvane Jungle 43.7, Wyldrim Top 43.0.
+
+`game/data/hero_matchups_v1.json` was regenerated from these games (display only): 39 of 40 heroes have at least one
+"struggles against" entry (38 before), 106 rows.
+
+Rating bands and hero win rates by format, 40,000 games a format (`docs/design/BAN-EXPERIMENT.md`, section "0.12.3 (R2)"):
+every GDD 9 band row is in its band in all three formats (the 5-ban +30 row, out at 0.11.2, is back in); side balance
+49.8 to 50.6; heroes outside 45 to 55 by format 1 / 1 / 0 (Tanglewick, out of scope). The "better draft wins" figure
+(Q2-ANALYSIS c, at most 58%) was not part of this run and was not re-measured.
