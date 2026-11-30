@@ -97,6 +97,8 @@ func _ready() -> void:
 	_feed = ArenaHud2.Feed.new(player, App.gs.club_name(App.gs.club()), App.gs.club_name(opp_id))
 	_stage.add_child(_feed)
 	_lineup = ArenaLineup.new(player, my_side)
+	if player.has_player_gold():    # Match Day M1: the lane-pair gold difference, when the log carries per-player gold
+		_lineup.gold_diff = func(slot: String, at: float) -> int: return player.lane_gold_diff(slot, at, my_side)
 	_lineup.tapped.connect(open_teams)
 	UI.tag(_lineup, "match.lineup", false)
 	_stage.add_child(_lineup)

@@ -2306,5 +2306,6 @@
   "report.plan.helped": "It helped you. It decided {pct}% of the result.",
   "report.plan.hurt": "It cost you. It decided {pct}% of the result.",
   "report.plan.none": "It made almost no difference to the result.",
-  "draft.coach_suggests_lane": "Coach suggests: {hero} in {lane}"
+  "draft.coach_suggests_lane": "Coach suggests: {hero} in {lane}",
+  "match.hero.gold": "Gold {g} earned, {f} of it from farming"
 }

@@ -46,3 +46,4 @@ One line per increment: time (SGT), what was done, gate result, commit. Founder'
 - 2026-11-30 11:30 SGT: laptop was off since 2026-11-28 evening; nothing was running (R1 and baseline had finished). Backups to E:. R2c draft rule and Coach lane label.
 - 2026-11-30 14:20 SGT: R2b option A (five heroes, try 2 kept; Embrel still out, to the Founder). Fast gate ALL GREEN. 40,000-game measurement running.
 - 2026-11-30 20:05 SGT: R2 measurement (40,000 games a format): every band in band, matchup table regenerated. R2 closed. M1 band proof running.
+- 2026-11-30 22:45 SGT: M1 per-player gold (proofs a and b identical). Fast gate ALL GREEN. Next R8 (0.12.3).

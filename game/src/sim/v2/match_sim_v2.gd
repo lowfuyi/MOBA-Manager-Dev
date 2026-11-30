@@ -12,6 +12,7 @@ extends RefCounted
 const SLOTS := ["top", "jg", "mid", "bot", "sup"]
 const LANE_OF := {"top": "top", "mid": "mid", "bot": "bot", "sup": "bot", "jg": ""}
 const TRACK_EVERY := 2.0   # = dt: one sample per macro step
+const PLAYER_EVERY := 10.0   # Match Day M1: per-player gold and farm samples (log only)
 const LANE_INTENTS := {"farm_lane": true, "siege": true, "defend": true, "split": true}
 const RANGED_ARCH := {"gunner": true, "spellcaster": true, "mender": true, "binder": true}
 
@@ -35,6 +36,9 @@ var ev: Array = []               # [t, type, ...]
 var track: Dictionary = {}       # key -> PackedFloat32Array [x, y, hp_frac, alive] per second
 var fronts: Dictionary = {}      # lane -> PackedFloat32Array front s per second
 var gold_track := {"B": PackedFloat32Array(), "R": PackedFloat32Array()}   # team gold earned, per sample
+var p_gold: Dictionary = {}      # Match Day M1 (log only): key -> PackedFloat32Array gold earned, every PLAYER_EVERY seconds
+var p_farm: Dictionary = {}      # key -> PackedFloat32Array lane and camp gold (cs_gold), same samples
+var _track_n := 0
 var winner := ""
 var end_reason := ""
 var fight_n := 0
@@ -153,6 +157,8 @@ func _setup(ta: Dictionary, tb: Dictionary, p_mseed: int, sets: Dictionary, ctx:
 			heroes.append(h)
 			by_key[h.key] = h
 			track[h.key] = PackedFloat32Array()
+			p_gold[h.key] = PackedFloat32Array()
+			p_farm[h.key] = PackedFloat32Array()
 			for iid in Items.shop(h):
 				log_ev([0.0, "buy", h.key, iid])
 	for tw in m["towers"]:
@@ -286,6 +292,17 @@ func _sample() -> void:
 		var gt: PackedFloat32Array = gold_track[side]
 		gt.append(_team_gold(side))
 		gold_track[side] = gt
+	# M1: per-player gold and farm, read only (no random draw, no state change), every PLAYER_EVERY s from t = 0
+	if _track_n % int(PLAYER_EVERY / TRACK_EVERY) == 0:
+		for h2 in heroes:
+			var hp2: SimHero = h2
+			var pg: PackedFloat32Array = p_gold[hp2.key]
+			pg.append(roundf(hp2.gold_total))
+			p_gold[hp2.key] = pg
+			var pf: PackedFloat32Array = p_farm[hp2.key]
+			pf.append(roundf(hp2.cs_gold))
+			p_farm[hp2.key] = pf
+	_track_n += 1
 
 
 func call_lead_s() -> float:
@@ -1153,7 +1170,8 @@ func _result() -> Dictionary:
 			"contests": contests, "noise": {}, "plan_used": plan_used.duplicate(), "v": 2, "len_s": t, "end_reason": end_reason,
 			"team_kills": team_kills.duplicate(), "towers": towers_down, "per": per, "first_blood": first_blood,
 			"gold": {"B": int(_team_gold("B")), "R": int(_team_gold("R"))},
-			"log": {"v": 2, "len_s": t, "ev": ev, "track": track, "fronts": fronts, "gold": gold_track, "track_every": TRACK_EVERY}}
+			"log": {"v": 2, "len_s": t, "ev": ev, "track": track, "fronts": fronts, "gold": gold_track, "track_every": TRACK_EVERY,
+					"p_gold": p_gold, "p_farm": p_farm, "player_every": PLAYER_EVERY}}
 
 
 ## v1-shaped contest values (signed for Blue, -1 to 1) read from the game, so readers of the v1 keys keep working.

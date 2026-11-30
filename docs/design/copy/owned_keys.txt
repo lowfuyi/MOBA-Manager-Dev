@@ -1702,3 +1702,4 @@ report.plan.helped
 report.plan.hurt
 report.plan.none
 draft.coach_suggests_lane
+match.hero.gold

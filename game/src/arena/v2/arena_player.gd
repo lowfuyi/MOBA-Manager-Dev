@@ -292,6 +292,39 @@ func items_of(key: String, t: float) -> Array:
 	return inv
 
 
+## Match Day M1: true when the log carries per-player gold and farm samples (logs before 0.12.3 do not).
+func has_player_gold() -> bool:
+	return not (log.get("p_gold", {}) as Dictionary).is_empty()
+
+
+func _player_sample(field: String, key: String, t: float) -> int:
+	var arr = (log.get(field, {}) as Dictionary).get(key, [])
+	if arr.size() == 0:
+		return 0
+	var x := clampf(t / float(log.get("player_every", 10.0)), 0.0, float(arr.size() - 1))
+	var i := int(x)
+	var j := mini(arr.size() - 1, i + 1)
+	return int(round(lerpf(float(arr[i]), float(arr[j]), x - float(i))))
+
+
+## Gold a hero has earned by game time t (from the log's 10 s samples, interpolated; 0 when the log has none).
+func gold_of(key: String, t: float) -> int:
+	return _player_sample("p_gold", key, t)
+
+
+## A hero's farm by t: the gold earned from lane waves and jungle camps. The simulation has no single minions (lane farm is a
+## flow of gold), so this is the game's "CS" in gold, not a count of last hits.
+func cs_of(key: String, t: float) -> int:
+	return _player_sample("p_farm", key, t)
+
+
+## Gold difference of a lane pair at t: `side`'s hero in `slot` minus the opposing hero in the same slot.
+func lane_gold_diff(slot: String, t: float, side: String = "") -> int:
+	var me := side if side != "" else my_side
+	var them := "R" if me == "B" else "B"
+	return gold_of(me + "." + slot, t) - gold_of(them + "." + slot, t)
+
+
 ## [kills, deaths, assists] of a hero at t (kills by towers count as deaths only).
 func kda_of(key: String, t: float) -> Array:
 	var k := 0

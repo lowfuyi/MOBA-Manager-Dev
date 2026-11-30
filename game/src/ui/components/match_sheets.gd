@@ -3,7 +3,7 @@ extends RefCounted
 ## Match Day M6: the sheets of the match screen. A hero sheet (tap a hero on the map) and a Teams sheet (tap the line-up
 ## panel): what a viewer could see on a broadcast at the current game time, from the ArenaPlayer (the finished game's log) and
 ## static data (heroes, kits, items). Any open sheet pauses the show (ScreenMatch). Display only: nothing here reads or
-## changes the simulation (A1, R7). Gold and CS per hero join when the log carries them (M1).
+## changes the simulation (A1, R7). Gold and farm per hero come from the log when it carries them (M1).
 
 const SLOTS := ["top", "jg", "mid", "bot", "sup"]
 
@@ -83,6 +83,8 @@ static func hero_body(c: Control, pl: ArenaPlayer, key: String, t: float, names:
 	var kda := pl.kda_of(key, t)
 	var hp := int(roundf(pl.hp(key, t) * 100.0))
 	_text(c, Strings.f("match.hero.stats", {"lv": pl.level_of(key, t), "hp": hp, "k": kda[0], "d": kda[1], "a": kda[2]}), UI.S_BODY, UI.TEXT)
+	if pl.has_player_gold():    # M1: gold and farm so far, from the log
+		_text(c, Strings.f("match.hero.gold", {"g": ArenaHud2.grouped(pl.gold_of(key, t)), "f": ArenaHud2.grouped(pl.cs_of(key, t))}), UI.S_SMALL, UI.TEXT2)
 	var dn := doing(pl, key, t)
 	_text(c, Strings.f("match.hero.doing", {"what": Strings.f(String(dn[0]), dn[1])}), UI.S_SMALL, UI.TEXT2)
 	_text(c, Strings.t("match.hero.items"), UI.S_BODY, UI.ACCENT)
