@@ -2796,41 +2796,39 @@
      "team": "B",
      "kind": "pick",
      "slot": "mid",
-     "hero": "gravenstone"
+     "hero": "ellowen"
     },
     {
      "n": 11,
      "team": "R",
      "kind": "pick",
      "slot": "jg",
-     "hero": "barrowick"
+     "hero": "tuskal"
     }
    ],
-   "final": -0.08116585492390133,
+   "final": -0.03190845969895803,
    "a_won": false,
-   "comp_b": 0.020000000000000004,
-   "comp_r": 0.020000000000000004,
+   "comp_b": 0.12,
+   "comp_r": 0.08,
    "style_b": "protect",
    "style_r": "dive",
    "lane_b": {
-    "mid": 0.1,
     "bot": 0.1
    },
    "lane_r": {
     "top": 0.1,
-    "jg": 0.1,
     "bot": 0.1
    },
    "early_b": {
     "top": 47.60357340022831,
     "jg": 43.173908090963906,
-    "mid": 37.508483575741366,
+    "mid": 47.08605303175629,
     "bot": 50.081839366202594,
     "sup": 42.84539808436351
    },
    "late_r": {
     "top": 56.955290795466915,
-    "jg": 48.09191463637377,
+    "jg": 56.38292166906414,
     "mid": 56.327741206687044,
     "bot": 64.32631595213317,
     "sup": 58.265735290325175
@@ -2926,15 +2924,15 @@
      "n": 9,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "brannoch"
+     "slot": "sup",
+     "hero": "bastrel"
     },
     {
      "n": 10,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "bastrel"
+     "slot": "mid",
+     "hero": "ellowen"
     },
     {
      "n": 11,
@@ -2944,14 +2942,13 @@
      "hero": "embrel"
     }
    ],
-   "final": -0.5542072018770492,
+   "final": -0.5235252341586195,
    "a_won": false,
-   "comp_b": 0.12,
+   "comp_b": 0.15,
    "comp_r": 0.12,
    "style_b": "skirmish",
    "style_r": "skirmish",
    "lane_b": {
-    "mid": 0.1,
     "bot": 0.1
    },
    "lane_r": {
@@ -2961,7 +2958,7 @@
    "early_b": {
     "top": 45.56367962784853,
     "jg": 45.524146580246764,
-    "mid": 28.560306555409515,
+    "mid": 34.33574695593588,
     "bot": 38.20730608918835,
     "sup": 38.020002331419526
    },
@@ -3615,7 +3612,7 @@
      "team": "B",
      "kind": "pick",
      "slot": "top",
-     "hero": "sootwing"
+     "hero": "tuskal"
     },
     {
      "n": 11,
@@ -3625,11 +3622,11 @@
      "hero": "maurelle"
     }
    ],
-   "final": 0.40360486776772253,
+   "final": 0.4655563502515614,
    "a_won": true,
    "comp_b": 0.12,
    "comp_r": 0.12,
-   "style_b": "dive",
+   "style_b": "skirmish",
    "style_r": "protect",
    "lane_b": {
     "top": 0.1,
@@ -3637,7 +3634,7 @@
    },
    "lane_r": {},
    "early_b": {
-    "top": 58.212621431748914,
+    "top": 69.4776071734814,
     "jg": 74.68475539909535,
     "mid": 67.79442208038327,
     "bot": 68.09468931409462,
@@ -4064,7 +4061,7 @@
      "team": "B",
      "kind": "pick",
      "slot": "jg",
-     "hero": "alderwyn"
+     "hero": "skarrow"
     },
     {
      "n": 9,
@@ -4106,24 +4103,24 @@
      "team": "B",
      "kind": "pick",
      "slot": "sup",
-     "hero": "wyncote"
+     "hero": "oriel"
     },
     {
      "n": 15,
      "team": "R",
      "kind": "pick",
      "slot": "bot",
-     "hero": "tanglewick"
+     "hero": "dovrin"
     }
    ],
-   "final": -0.057149652514279004,
+   "final": -0.03216671231636334,
    "a_won": false,
-   "comp_b": 0.12,
-   "comp_r": 0.12,
+   "comp_b": 0.15,
+   "comp_r": 0.06,
    "style_b": "siege",
    "style_r": "dive",
    "lane_b": {
-    "jg": 0.1
+    "bot": 0.1
    },
    "lane_r": {
     "top": 0.1,
@@ -4131,16 +4128,16 @@
    },
    "early_b": {
     "top": 58.61648331155415,
-    "jg": 52.16200521381537,
+    "jg": 60.39172800522211,
     "mid": 60.336704088639934,
     "bot": 55.00059410872858,
-    "sup": 59.33997833734456
+    "sup": 55.52214249492817
    },
    "late_r": {
     "top": 64.75209640065624,
     "jg": 57.68140892186643,
     "mid": 62.7766639695098,
-    "bot": 51.31880376262285,
+    "bot": 61.07911299207385,
     "sup": 68.49099676916005
    },
    "con_b": 53.4,
@@ -4262,15 +4259,15 @@
      "n": 13,
      "team": "B",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "tanglewick"
+     "slot": "top",
+     "hero": "skarrow"
     },
     {
      "n": 14,
      "team": "B",
      "kind": "pick",
-     "slot": "top",
-     "hero": "skarrow"
+     "slot": "bot",
+     "hero": "tamsel"
     },
     {
      "n": 15,
@@ -4280,11 +4277,11 @@
      "hero": "ellowen"
     }
    ],
-   "final": -0.4859523434487728,
+   "final": -0.4243631391403765,
    "a_won": false,
-   "comp_b": 0.08,
+   "comp_b": 0.04,
    "comp_r": 0.04,
-   "style_b": "skirmish",
+   "style_b": "protect",
    "style_r": "dive",
    "lane_b": {
     "top": 0.1,
@@ -4298,7 +4295,7 @@
     "top": 44.406035963869215,
     "jg": 45.99046582791127,
     "mid": 43.94104206470542,
-    "bot": 35.52719994979402,
+    "bot": 40.038392885342276,
     "sup": 49.22201178681316
    },
    "late_r": {
@@ -4730,7 +4727,7 @@
      "team": "R",
      "kind": "pick",
      "slot": "bot",
-     "hero": "alderwyn"
+     "hero": "pellam"
     },
     {
      "n": 10,
@@ -4751,7 +4748,7 @@
      "team": "R",
      "kind": "pick",
      "slot": "jg",
-     "hero": "ellowen"
+     "hero": "marrek"
     },
     {
      "n": 13,
@@ -4765,42 +4762,42 @@
      "team": "B",
      "kind": "pick",
      "slot": "mid",
-     "hero": "embrel"
+     "hero": "ellowen"
     },
     {
      "n": 15,
      "team": "R",
      "kind": "pick",
      "slot": "mid",
-     "hero": "orisande"
+     "hero": "embrel"
     }
    ],
-   "final": 0.30189742569261535,
+   "final": 0.24405275156210682,
    "a_won": true,
    "comp_b": 0.12,
    "comp_r": 0.15,
    "style_b": "dive",
-   "style_r": "dive",
+   "style_r": "skirmish",
    "lane_b": {
     "top": 0.1,
     "bot": 0.1
    },
    "lane_r": {
     "mid": 0.1,
-    "bot": 0.1
+    "jg": 0.1
    },
    "early_b": {
     "top": 44.96702112187455,
     "jg": 45.524146580246764,
-    "mid": 33.390128995468416,
+    "mid": 34.33574695593588,
     "bot": 38.20730608918835,
     "sup": 38.020002331419526
    },
    "late_r": {
     "top": 47.60521426709349,
-    "jg": 44.33455181563891,
-    "mid": 45.370764393051815,
-    "bot": 40.33026139793378,
+    "jg": 54.403748045361134,
+    "mid": 43.447346080892615,
+    "bot": 49.948009345185625,
     "sup": 53.792322046766046
    },
    "con_b": 33.8,
@@ -5087,15 +5084,15 @@
      "n": 13,
      "team": "B",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "alderwyn"
+     "slot": "mid",
+     "hero": "embrel"
     },
     {
      "n": 14,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "tessarine"
+     "slot": "bot",
+     "hero": "ketterick"
     },
     {
      "n": 15,
@@ -5105,15 +5102,14 @@
      "hero": "tamsel"
     }
    ],
-   "final": -0.01607184917982718,
+   "final": -0.02086451978974599,
    "a_won": false,
-   "comp_b": 0.08,
+   "comp_b": 0.020000000000000004,
    "comp_r": 0.06,
-   "style_b": "siege",
+   "style_b": "skirmish",
    "style_r": "skirmish",
    "lane_b": {
-    "top": 0.1,
-    "bot": 0.1
+    "top": 0.1
    },
    "lane_r": {
     "jg": 0.1,
@@ -5122,8 +5118,8 @@
    "early_b": {
     "top": 45.469674002428405,
     "jg": 45.524146580246764,
-    "mid": 31.957444989198937,
-    "bot": 31.20752643498904,
+    "mid": 33.390128995468416,
+    "bot": 34.61645444821015,
     "sup": 36.37383830046922
    },
    "late_r": {
@@ -5320,26 +5316,26 @@
    "match_id": "H-B-0-embe-moss",
    "full": false,
    "human": {
-    "0": "dovrin",
+    "0": "tuskal",
     "2": [
-     "mid",
-     "brannoch"
+     "bot",
+     "lanthorn"
     ],
     "5": [
-     "bot",
-     "vellgrim"
+     "sup",
+     "jorreck"
     ],
     "6": [
-     "sup",
-     "alderwyn"
+     "jg",
+     "embrel"
     ],
     "9": [
-     "jg",
-     "tessarine"
+     "mid",
+     "gravenstone"
     ],
     "10": [
      "top",
-     "pellam"
+     "wyldrim"
     ]
    },
    "log": [
@@ -5348,7 +5344,7 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "dovrin"
+     "hero": "tuskal"
     },
     {
      "n": 1,
@@ -5361,8 +5357,8 @@
      "n": 2,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "brannoch"
+     "slot": "bot",
+     "hero": "lanthorn"
     },
     {
      "n": 3,
@@ -5382,15 +5378,15 @@
      "n": 5,
      "team": "B",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "vellgrim"
+     "slot": "sup",
+     "hero": "jorreck"
     },
     {
      "n": 6,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "alderwyn"
+     "slot": "jg",
+     "hero": "embrel"
     },
     {
      "n": 7,
@@ -5403,54 +5399,51 @@
      "n": 8,
      "team": "R",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "barrowick"
+     "slot": "bot",
+     "hero": "pellam"
     },
     {
      "n": 9,
      "team": "B",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "tessarine"
+     "slot": "mid",
+     "hero": "gravenstone"
     },
     {
      "n": 10,
      "team": "B",
      "kind": "pick",
      "slot": "top",
-     "hero": "pellam"
+     "hero": "wyldrim"
     },
     {
      "n": 11,
      "team": "R",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "hegwin"
+     "slot": "mid",
+     "hero": "dovrin"
     }
    ],
-   "final": 0.3904209964369575,
+   "final": 0.397686023426279,
    "a_won": true,
-   "comp_b": 0.08,
+   "comp_b": 0.12,
    "comp_r": 0.12,
    "style_b": "protect",
-   "style_r": "dive",
+   "style_r": "protect",
    "lane_b": {},
-   "lane_r": {
-    "mid": 0.1,
-    "bot": 0.1
-   },
+   "lane_r": {},
    "early_b": {
-    "top": 46.15525272467439,
-    "jg": 53.80568846836945,
-    "mid": 49.58989757675316,
-    "bot": 52.25305166364603,
-    "sup": 54.571959615537025
+    "top": 56.50881147725348,
+    "jg": 55.2153518494034,
+    "mid": 49.23436548496104,
+    "bot": 48.86097928651316,
+    "sup": 46.77138717757926
    },
    "late_r": {
     "top": 47.60521426709349,
     "jg": 53.808986729532045,
-    "mid": 38.12615538107018,
-    "bot": 39.85877487562897,
+    "mid": 44.40567243886259,
+    "bot": 49.948009345185625,
     "sup": 54.20977375225683
    },
    "con_b": 52.0,
@@ -5470,343 +5463,31 @@
    }
   },
   {
-   "blue": "emberfen_hounds",
-   "red": "ironquill_wolves",
-   "save_seed": 726979199,
-   "match_id": "H-B-1-embe-iron",
+   "blue": "thornwick_stags",
+   "red": "northreach_corsairs",
+   "save_seed": 497981184,
+   "match_id": "H-B-1-thor-nort",
    "full": false,
    "human": {
-    "0": "sparrowe",
+    "0": "quillith",
     "2": [
-     "mid",
-     "barrowick"
-    ],
-    "5": [
      "jg",
-     "veshra"
-    ],
-    "6": [
-     "sup",
-     "cindrel"
-    ],
-    "9": [
-     "top",
-     "orrick"
-    ],
-    "10": [
-     "bot",
-     "nimbrel"
-    ]
-   },
-   "log": [
-    {
-     "n": 0,
-     "team": "B",
-     "kind": "ban",
-     "slot": "",
-     "hero": "sparrowe"
-    },
-    {
-     "n": 1,
-     "team": "R",
-     "kind": "ban",
-     "slot": "",
-     "hero": "tanglewick"
-    },
-    {
-     "n": 2,
-     "team": "B",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "barrowick"
-    },
-    {
-     "n": 3,
-     "team": "R",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "quillith"
-    },
-    {
-     "n": 4,
-     "team": "R",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "dovrin"
-    },
-    {
-     "n": 5,
-     "team": "B",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "veshra"
-    },
-    {
-     "n": 6,
-     "team": "B",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "cindrel"
-    },
-    {
-     "n": 7,
-     "team": "R",
-     "kind": "pick",
-     "slot": "top",
-     "hero": "wyldrim"
-    },
-    {
-     "n": 8,
-     "team": "R",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "fennimore"
-    },
-    {
-     "n": 9,
-     "team": "B",
-     "kind": "pick",
-     "slot": "top",
-     "hero": "orrick"
-    },
-    {
-     "n": 10,
-     "team": "B",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "nimbrel"
-    },
-    {
-     "n": 11,
-     "team": "R",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "ottomere"
-    }
-   ],
-   "final": 0.8387583792746994,
-   "a_won": true,
-   "comp_b": 0.04,
-   "comp_r": 0.12,
-   "style_b": "skirmish",
-   "style_r": "skirmish",
-   "lane_b": {},
-   "lane_r": {
-    "mid": 0.1,
-    "jg": 0.1
-   },
-   "early_b": {
-    "top": 56.517434301285235,
-    "jg": 70.15982339322905,
-    "mid": 52.63159762240961,
-    "bot": 52.97007277289139,
-    "sup": 44.00442187872648
-   },
-   "late_r": {
-    "top": 39.156291244223745,
-    "jg": 39.96012638370692,
-    "mid": 32.23907553064843,
-    "bot": 39.891094746623054,
-    "sup": 39.09012690077841
-   },
-   "con_b": 52.0,
-   "lineup_b": {
-    "top": "p061",
-    "jg": "p064",
-    "mid": "p065",
-    "bot": "p067",
-    "sup": "p069"
-   },
-   "lineup_r": {
-    "top": "p001",
-    "jg": "p004",
-    "mid": "p002",
-    "bot": "p007",
-    "sup": "p009"
-   }
-  },
-  {
-   "blue": "stormvale_herons",
-   "red": "saltmarrow_gulls",
-   "save_seed": 565544176,
-   "match_id": "H-B-2-stor-salt",
-   "full": false,
-   "human": {
-    "0": "corvane",
-    "2": [
-     "mid",
      "orisande"
     ],
     "5": [
-     "bot",
-     "oriel"
+     "mid",
+     "orrick"
     ],
     "6": [
-     "sup",
-     "cindrel"
+     "bot",
+     "ottomere"
     ],
     "9": [
-     "jg",
-     "veshra"
+     "sup",
+     "wyncote"
     ],
     "10": [
      "top",
-     "lanthorn"
-    ]
-   },
-   "log": [
-    {
-     "n": 0,
-     "team": "B",
-     "kind": "ban",
-     "slot": "",
-     "hero": "corvane"
-    },
-    {
-     "n": 1,
-     "team": "R",
-     "kind": "ban",
-     "slot": "",
-     "hero": "ketterick"
-    },
-    {
-     "n": 2,
-     "team": "B",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "orisande"
-    },
-    {
-     "n": 3,
-     "team": "R",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "quillith"
-    },
-    {
-     "n": 4,
-     "team": "R",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "wyldrim"
-    },
-    {
-     "n": 5,
-     "team": "B",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "oriel"
-    },
-    {
-     "n": 6,
-     "team": "B",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "cindrel"
-    },
-    {
-     "n": 7,
-     "team": "R",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "ellowen"
-    },
-    {
-     "n": 8,
-     "team": "R",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "dovrin"
-    },
-    {
-     "n": 9,
-     "team": "B",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "veshra"
-    },
-    {
-     "n": 10,
-     "team": "B",
-     "kind": "pick",
-     "slot": "top",
-     "hero": "lanthorn"
-    },
-    {
-     "n": 11,
-     "team": "R",
-     "kind": "pick",
-     "slot": "top",
-     "hero": "maurelle"
-    }
-   ],
-   "final": 0.16318881667877022,
-   "a_won": true,
-   "comp_b": 0.03,
-   "comp_r": 0.08,
-   "style_b": "siege",
-   "style_r": "siege",
-   "lane_b": {},
-   "lane_r": {
-    "top": 0.1,
-    "bot": 0.1
-   },
-   "early_b": {
-    "top": 46.16179602051279,
-    "jg": 63.11833932771104,
-    "mid": 59.302676927798,
-    "bot": 46.84593924871203,
-    "sup": 45.53475628256308
-   },
-   "late_r": {
-    "top": 54.326315087026906,
-    "jg": 66.04900337292743,
-    "mid": 70.18725257299235,
-    "bot": 71.25854494353597,
-    "sup": 59.46932247049266
-   },
-   "con_b": 53.4,
-   "lineup_b": {
-    "top": "p072",
-    "jg": "p074",
-    "mid": "p075",
-    "bot": "p077",
-    "sup": "p080"
-   },
-   "lineup_r": {
-    "top": "p092",
-    "jg": "p093",
-    "mid": "p096",
-    "bot": "p097",
-    "sup": "p100"
-   }
-  },
-  {
-   "blue": "saltmarrow_gulls",
-   "red": "emberfen_hounds",
-   "save_seed": 18934263,
-   "match_id": "H-R-0-salt-embe",
-   "full": false,
-   "human": {
-    "1": "brixley",
-    "3": [
-     "top",
-     "oriel"
-    ],
-    "4": [
-     "mid",
-     "wyncote"
-    ],
-    "7": [
-     "jg",
-     "dunmarrow"
-    ],
-    "8": [
-     "sup",
-     "hegwin"
-    ],
-    "11": [
-     "bot",
      "tanglewick"
     ]
    },
@@ -5816,110 +5497,267 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "corvane"
+     "hero": "quillith"
     },
     {
      "n": 1,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "brixley"
+     "hero": "jorreck"
     },
     {
      "n": 2,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "quillith"
+     "slot": "jg",
+     "hero": "orisande"
     },
     {
      "n": 3,
      "team": "R",
      "kind": "pick",
-     "slot": "top",
-     "hero": "oriel"
+     "slot": "mid",
+     "hero": "ellowen"
     },
     {
      "n": 4,
      "team": "R",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "wyncote"
+     "slot": "top",
+     "hero": "barrowick"
     },
     {
      "n": 5,
      "team": "B",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "wyldrim"
+     "slot": "mid",
+     "hero": "orrick"
     },
     {
      "n": 6,
      "team": "B",
      "kind": "pick",
      "slot": "bot",
-     "hero": "dovrin"
+     "hero": "ottomere"
     },
     {
      "n": 7,
      "team": "R",
      "kind": "pick",
      "slot": "jg",
-     "hero": "dunmarrow"
+     "hero": "sootwing"
     },
     {
      "n": 8,
      "team": "R",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "hegwin"
+     "slot": "bot",
+     "hero": "dovrin"
     },
     {
      "n": 9,
      "team": "B",
      "kind": "pick",
-     "slot": "top",
-     "hero": "alderwyn"
+     "slot": "sup",
+     "hero": "wyncote"
     },
     {
      "n": 10,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "bastrel"
+     "slot": "top",
+     "hero": "tanglewick"
     },
     {
      "n": 11,
      "team": "R",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "tanglewick"
+     "slot": "sup",
+     "hero": "corvane"
     }
    ],
-   "final": 0.5837205716431634,
+   "final": 0.3631002989106859,
    "a_won": true,
-   "comp_b": 0.12,
-   "comp_r": 0.12,
-   "style_b": "skirmish",
+   "comp_b": -0.03,
+   "comp_r": 0.020000000000000004,
+   "style_b": "dive",
    "style_r": "dive",
    "lane_b": {
+    "bot": 0.1
+   },
+   "lane_r": {
+    "bot": 0.1
+   },
+   "early_b": {
+    "top": 57.170452386845525,
+    "jg": 54.87121289604299,
+    "mid": 51.91984175604324,
+    "bot": 50.257779704061036,
+    "sup": 64.42811012324316
+   },
+   "late_r": {
+    "top": 53.77193474917278,
+    "jg": 50.73933220398969,
+    "mid": 49.84066375413366,
+    "bot": 56.68187904102139,
+    "sup": 45.77734640471635
+   },
+   "con_b": 71.4,
+   "lineup_b": {
+    "top": "p082",
+    "jg": "p083",
+    "mid": "p086",
+    "bot": "p088",
+    "sup": "p090"
+   },
+   "lineup_r": {
+    "top": "p052",
+    "jg": "p054",
+    "mid": "p056",
+    "bot": "p058",
+    "sup": "p059"
+   }
+  },
+  {
+   "blue": "saltmarrow_gulls",
+   "red": "thornwick_stags",
+   "save_seed": 775250456,
+   "match_id": "H-B-2-salt-thor",
+   "full": false,
+   "human": {
+    "0": "oriel",
+    "2": [
+     "jg",
+     "ketterick"
+    ],
+    "5": [
+     "sup",
+     "marrek"
+    ],
+    "6": [
+     "top",
+     "orrick"
+    ],
+    "9": [
+     "bot",
+     "sunnivah"
+    ],
+    "10": [
+     "mid",
+     "dunmarrow"
+    ]
+   },
+   "log": [
+    {
+     "n": 0,
+     "team": "B",
+     "kind": "ban",
+     "slot": "",
+     "hero": "oriel"
+    },
+    {
+     "n": 1,
+     "team": "R",
+     "kind": "ban",
+     "slot": "",
+     "hero": "wyldrim"
+    },
+    {
+     "n": 2,
+     "team": "B",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "ketterick"
+    },
+    {
+     "n": 3,
+     "team": "R",
+     "kind": "pick",
+     "slot": "bot",
+     "hero": "jorreck"
+    },
+    {
+     "n": 4,
+     "team": "R",
+     "kind": "pick",
+     "slot": "top",
+     "hero": "ottomere"
+    },
+    {
+     "n": 5,
+     "team": "B",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "marrek"
+    },
+    {
+     "n": 6,
+     "team": "B",
+     "kind": "pick",
+     "slot": "top",
+     "hero": "orrick"
+    },
+    {
+     "n": 7,
+     "team": "R",
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "ellowen"
+    },
+    {
+     "n": 8,
+     "team": "R",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "corvane"
+    },
+    {
+     "n": 9,
+     "team": "B",
+     "kind": "pick",
+     "slot": "bot",
+     "hero": "sunnivah"
+    },
+    {
+     "n": 10,
+     "team": "B",
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "dunmarrow"
+    },
+    {
+     "n": 11,
+     "team": "R",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "fennimore"
+    }
+   ],
+   "final": -0.5513307643514556,
+   "a_won": false,
+   "comp_b": 0.12,
+   "comp_r": 0.15,
+   "style_b": "protect",
+   "style_r": "dive",
+   "lane_b": {},
+   "lane_r": {
     "top": 0.1,
     "bot": 0.1
    },
-   "lane_r": {},
    "early_b": {
-    "top": 60.984643220582676,
-    "jg": 74.68475539909535,
-    "mid": 67.79442208038327,
-    "bot": 68.09468931409462,
-    "sup": 72.23028246329393
+    "top": 68.29897095638243,
+    "jg": 56.46436589462704,
+    "mid": 54.412239902386254,
+    "bot": 51.91834267822671,
+    "sup": 55.79092618084979
    },
    "late_r": {
-    "top": 43.74122163454316,
-    "jg": 49.354598674275614,
-    "mid": 48.11719509863277,
-    "bot": 51.43989082626572,
-    "sup": 47.67700726270302
+    "top": 69.68626872921654,
+    "jg": 57.68140892186643,
+    "mid": 62.7766639695098,
+    "bot": 63.69462833578812,
+    "sup": 68.49099676916005
    },
    "con_b": 66.0,
    "lineup_b": {
@@ -5930,173 +5768,18 @@
     "sup": "p100"
    },
    "lineup_r": {
-    "top": "p061",
-    "jg": "p064",
-    "mid": "p065",
-    "bot": "p067",
-    "sup": "p069"
+    "top": "p082",
+    "jg": "p083",
+    "mid": "p086",
+    "bot": "p088",
+    "sup": "p090"
    }
   },
   {
-   "blue": "northreach_corsairs",
-   "red": "saltmarrow_gulls",
-   "save_seed": 760493460,
-   "match_id": "H-R-1-nort-salt",
-   "full": false,
-   "human": {
-    "1": "quillith",
-    "3": [
-     "top",
-     "orisande"
-    ],
-    "4": [
-     "bot",
-     "ketterick"
-    ],
-    "7": [
-     "sup",
-     "vellgrim"
-    ],
-    "8": [
-     "mid",
-     "marrek"
-    ],
-    "11": [
-     "jg",
-     "dunmarrow"
-    ]
-   },
-   "log": [
-    {
-     "n": 0,
-     "team": "B",
-     "kind": "ban",
-     "slot": "",
-     "hero": "wyldrim"
-    },
-    {
-     "n": 1,
-     "team": "R",
-     "kind": "ban",
-     "slot": "",
-     "hero": "quillith"
-    },
-    {
-     "n": 2,
-     "team": "B",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "ellowen"
-    },
-    {
-     "n": 3,
-     "team": "R",
-     "kind": "pick",
-     "slot": "top",
-     "hero": "orisande"
-    },
-    {
-     "n": 4,
-     "team": "R",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "ketterick"
-    },
-    {
-     "n": 5,
-     "team": "B",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "dovrin"
-    },
-    {
-     "n": 6,
-     "team": "B",
-     "kind": "pick",
-     "slot": "top",
-     "hero": "barrowick"
-    },
-    {
-     "n": 7,
-     "team": "R",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "vellgrim"
-    },
-    {
-     "n": 8,
-     "team": "R",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "marrek"
-    },
-    {
-     "n": 9,
-     "team": "B",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "sootwing"
-    },
-    {
-     "n": 10,
-     "team": "B",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "bastrel"
-    },
-    {
-     "n": 11,
-     "team": "R",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "dunmarrow"
-    }
-   ],
-   "final": -0.2611914966218606,
-   "a_won": false,
-   "comp_b": 0.08,
-   "comp_r": 0.020000000000000004,
-   "style_b": "dive",
-   "style_r": "dive",
-   "lane_b": {
-    "bot": 0.1
-   },
-   "lane_r": {},
-   "early_b": {
-    "top": 61.86612881645624,
-    "jg": 47.13210153148345,
-    "mid": 54.25904460533754,
-    "bot": 57.32282946145369,
-    "sup": 53.419228723489
-   },
-   "late_r": {
-    "top": 54.656947880444534,
-    "jg": 54.4024113245659,
-    "mid": 59.665533848610664,
-    "bot": 74.04062281873003,
-    "sup": 65.32954530336393
-   },
-   "con_b": 48.2,
-   "lineup_b": {
-    "top": "p052",
-    "jg": "p054",
-    "mid": "p056",
-    "bot": "p058",
-    "sup": "p059"
-   },
-   "lineup_r": {
-    "top": "p092",
-    "jg": "p093",
-    "mid": "p096",
-    "bot": "p097",
-    "sup": "p100"
-   }
-  },
-  {
-   "blue": "ironquill_wolves",
+   "blue": "gildmoor_raiders",
    "red": "duskwater_foxes",
-   "save_seed": 407836575,
-   "match_id": "H-R-2-iron-dusk",
+   "save_seed": 492553125,
+   "match_id": "H-R-0-gild-dusk",
    "full": false,
    "human": {
     "1": "harkin",
@@ -6140,8 +5823,8 @@
      "n": 2,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "tanglewick"
+     "slot": "top",
+     "hero": "ottomere"
     },
     {
      "n": 3,
@@ -6162,14 +5845,14 @@
      "team": "B",
      "kind": "pick",
      "slot": "jg",
-     "hero": "sootwing"
+     "hero": "tuskal"
     },
     {
      "n": 6,
      "team": "B",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "jorreck"
+     "slot": "sup",
+     "hero": "wyncote"
     },
     {
      "n": 7,
@@ -6189,15 +5872,15 @@
      "n": 9,
      "team": "B",
      "kind": "pick",
-     "slot": "top",
-     "hero": "wyldrim"
+     "slot": "mid",
+     "hero": "embrel"
     },
     {
      "n": 10,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "ottomere"
+     "slot": "bot",
+     "hero": "brixley"
     },
     {
      "n": 11,
@@ -6207,23 +5890,23 @@
      "hero": "vellgrim"
     }
    ],
-   "final": 0.016727978508041086,
+   "final": 0.41656614405706843,
    "a_won": true,
-   "comp_b": 0.06999999999999999,
+   "comp_b": 0.08,
    "comp_r": 0.03,
-   "style_b": "protect",
+   "style_b": "skirmish",
    "style_r": "skirmish",
    "lane_b": {
-    "mid": 0.1,
-    "jg": 0.1
+    "jg": 0.1,
+    "bot": 0.1
    },
    "lane_r": {},
    "early_b": {
-    "top": 45.56367962784853,
-    "jg": 41.38019364024083,
-    "mid": 26.848725650210174,
-    "bot": 38.20730608918835,
-    "sup": 37.61176361441657
+    "top": 47.60357340022831,
+    "jg": 45.29286709449762,
+    "mid": 46.49883476608452,
+    "bot": 47.089276776810344,
+    "sup": 43.949515061763584
    },
    "late_r": {
     "top": 39.67667300384607,
@@ -6232,13 +5915,13 @@
     "bot": 28.5933749862913,
     "sup": 34.37689601119524
    },
-   "con_b": 33.8,
+   "con_b": 39.6,
    "lineup_b": {
-    "top": "p001",
-    "jg": "p004",
-    "mid": "p002",
-    "bot": "p007",
-    "sup": "p009"
+    "top": "p021",
+    "jg": "p023",
+    "mid": "p025",
+    "bot": "p028",
+    "sup": "p030"
    },
    "lineup_r": {
     "top": "p011",
@@ -6252,31 +5935,29 @@
    "blue": "ironquill_wolves",
    "red": "emberfen_hounds",
    "save_seed": 38469945,
-   "match_id": "H-B-0-iron-embe",
-   "full": true,
+   "match_id": "H-R-1-iron-embe",
+   "full": false,
    "human": {
-    "0": "bastrel",
-    "2": "wyldrim",
-    "4": [
+    "1": "bastrel",
+    "3": [
      "mid",
+     "wyldrim"
+    ],
+    "4": [
+     "bot",
      "ketterick"
     ],
     "7": [
-     "bot",
+     "top",
      "embrel"
     ],
     "8": [
-     "top",
+     "jg",
      "tuskal"
     ],
-    "11": "dunmarrow",
-    "13": [
-     "jg",
-     "lanthorn"
-    ],
-    "14": [
+    "11": [
      "sup",
-     "sootwing"
+     "dunmarrow"
     ]
    },
    "log": [
@@ -6285,135 +5966,109 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "bastrel"
+     "hero": "corvane"
     },
     {
      "n": 1,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "dovrin"
+     "hero": "bastrel"
     },
     {
      "n": 2,
      "team": "B",
-     "kind": "ban",
-     "slot": "",
-     "hero": "wyldrim"
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "tanglewick"
     },
     {
      "n": 3,
      "team": "R",
-     "kind": "ban",
-     "slot": "",
-     "hero": "jorreck"
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "wyldrim"
     },
     {
      "n": 4,
-     "team": "B",
+     "team": "R",
      "kind": "pick",
-     "slot": "mid",
+     "slot": "bot",
      "hero": "ketterick"
     },
     {
      "n": 5,
-     "team": "R",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "corvane"
-    },
-    {
-     "n": 6,
-     "team": "R",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "veshra"
-    },
-    {
-     "n": 7,
      "team": "B",
      "kind": "pick",
      "slot": "bot",
+     "hero": "dovrin"
+    },
+    {
+     "n": 6,
+     "team": "B",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "quillith"
+    },
+    {
+     "n": 7,
+     "team": "R",
+     "kind": "pick",
+     "slot": "top",
      "hero": "embrel"
     },
     {
      "n": 8,
-     "team": "B",
+     "team": "R",
      "kind": "pick",
-     "slot": "top",
+     "slot": "jg",
      "hero": "tuskal"
     },
     {
      "n": 9,
-     "team": "R",
+     "team": "B",
      "kind": "pick",
      "slot": "top",
-     "hero": "hegwin"
+     "hero": "vellgrim"
     },
     {
      "n": 10,
-     "team": "R",
-     "kind": "ban",
-     "slot": "",
-     "hero": "tanglewick"
-    },
-    {
-     "n": 11,
      "team": "B",
-     "kind": "ban",
-     "slot": "",
-     "hero": "dunmarrow"
-    },
-    {
-     "n": 12,
-     "team": "R",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "pellam"
-    },
-    {
-     "n": 13,
-     "team": "B",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "lanthorn"
-    },
-    {
-     "n": 14,
-     "team": "B",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "sootwing"
-    },
-    {
-     "n": 15,
-     "team": "R",
      "kind": "pick",
      "slot": "mid",
      "hero": "ellowen"
+    },
+    {
+     "n": 11,
+     "team": "R",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "dunmarrow"
     }
    ],
-   "final": 0.3914340620010702,
-   "a_won": true,
-   "comp_b": 0.0,
-   "comp_r": 0.12,
-   "style_b": "skirmish",
-   "style_r": "dive",
-   "lane_b": {},
+   "final": -0.9601946681825217,
+   "a_won": false,
+   "comp_b": 0.020000000000000004,
+   "comp_r": 0.06,
+   "style_b": "siege",
+   "style_r": "skirmish",
+   "lane_b": {
+    "bot": 0.1
+   },
    "lane_r": {},
    "early_b": {
-    "top": 44.06086840987742,
-    "jg": 33.439006080529076,
-    "mid": 26.48131860786534,
-    "bot": 30.544957603395066,
-    "sup": 29.864071350506688
+    "top": 45.469674002428405,
+    "jg": 45.524146580246764,
+    "mid": 34.33574695593588,
+    "bot": 38.03057728853081,
+    "sup": 37.61176361441657
    },
    "late_r": {
-    "top": 54.954686723543446,
-    "jg": 59.9711360876714,
-    "mid": 58.0973939586214,
-    "bot": 65.34989121189386,
-    "sup": 57.64193500430106
+    "top": 47.174921913749124,
+    "jg": 58.82273396191567,
+    "mid": 47.67901539574238,
+    "bot": 67.02259362128379,
+    "sup": 47.10018990528609
    },
    "con_b": 33.8,
    "lineup_b": {
@@ -6435,31 +6090,29 @@
    "blue": "northreach_corsairs",
    "red": "saltmarrow_gulls",
    "save_seed": 756459980,
-   "match_id": "H-B-1-nort-salt",
-   "full": true,
+   "match_id": "H-R-2-nort-salt",
+   "full": false,
    "human": {
-    "0": "tanglewick",
-    "2": "corvane",
+    "1": "tessarine",
+    "3": [
+     "bot",
+     "quillith"
+    ],
     "4": [
-     "mid",
-     "vellgrim"
+     "top",
+     "brannoch"
     ],
     "7": [
-     "top",
-     "orisande"
+     "mid",
+     "wyncote"
     ],
     "8": [
-     "jg",
-     "cindrel"
-    ],
-    "11": "tessarine",
-    "13": [
      "sup",
-     "veshra"
+     "bastrel"
     ],
-    "14": [
-     "bot",
-     "dunmarrow"
+    "11": [
+     "jg",
+     "alderwyn"
     ]
    },
    "log": [
@@ -6468,139 +6121,110 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "tanglewick"
+     "hero": "wyldrim"
     },
     {
      "n": 1,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "ellowen"
+     "hero": "tessarine"
     },
     {
      "n": 2,
      "team": "B",
-     "kind": "ban",
-     "slot": "",
-     "hero": "corvane"
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "ellowen"
     },
     {
      "n": 3,
      "team": "R",
-     "kind": "ban",
-     "slot": "",
-     "hero": "brannoch"
+     "kind": "pick",
+     "slot": "bot",
+     "hero": "quillith"
     },
     {
      "n": 4,
-     "team": "B",
+     "team": "R",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "vellgrim"
+     "slot": "top",
+     "hero": "brannoch"
     },
     {
      "n": 5,
-     "team": "R",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "hegwin"
-    },
-    {
-     "n": 6,
-     "team": "R",
-     "kind": "pick",
-     "slot": "jg",
-     "hero": "wyldrim"
-    },
-    {
-     "n": 7,
      "team": "B",
      "kind": "pick",
      "slot": "top",
-     "hero": "orisande"
+     "hero": "barrowick"
     },
     {
-     "n": 8,
+     "n": 6,
      "team": "B",
      "kind": "pick",
      "slot": "jg",
-     "hero": "cindrel"
+     "hero": "sootwing"
+    },
+    {
+     "n": 7,
+     "team": "R",
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "wyncote"
+    },
+    {
+     "n": 8,
+     "team": "R",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "bastrel"
     },
     {
      "n": 9,
-     "team": "R",
+     "team": "B",
      "kind": "pick",
      "slot": "bot",
      "hero": "dovrin"
     },
     {
      "n": 10,
-     "team": "R",
-     "kind": "ban",
-     "slot": "",
-     "hero": "barrowick"
+     "team": "B",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "sunnivah"
     },
     {
      "n": 11,
-     "team": "B",
-     "kind": "ban",
-     "slot": "",
-     "hero": "tessarine"
-    },
-    {
-     "n": 12,
      "team": "R",
      "kind": "pick",
-     "slot": "top",
-     "hero": "maurelle"
-    },
-    {
-     "n": 13,
-     "team": "B",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "veshra"
-    },
-    {
-     "n": 14,
-     "team": "B",
-     "kind": "pick",
-     "slot": "bot",
-     "hero": "dunmarrow"
-    },
-    {
-     "n": 15,
-     "team": "R",
-     "kind": "pick",
-     "slot": "sup",
-     "hero": "sootwing"
+     "slot": "jg",
+     "hero": "alderwyn"
     }
    ],
-   "final": -0.7553368040100631,
+   "final": -0.5373687065387507,
    "a_won": false,
-   "comp_b": 0.06,
-   "comp_r": 0.04,
-   "style_b": "dive",
-   "style_r": "protect",
-   "lane_b": {},
-   "lane_r": {
+   "comp_b": 0.04,
+   "comp_r": 0.08,
+   "style_b": "protect",
+   "style_r": "dive",
+   "lane_b": {
     "top": 0.1,
-    "mid": 0.1,
     "bot": 0.1
    },
+   "lane_r": {},
    "early_b": {
-    "top": 47.84651029448304,
-    "jg": 38.11213056251242,
-    "mid": 41.11951713919323,
-    "bot": 46.31033958043643,
-    "sup": 44.086862297233374
+    "top": 61.86612881645624,
+    "jg": 47.13210153148345,
+    "mid": 54.25904460533754,
+    "bot": 57.32282946145369,
+    "sup": 48.54181025692883
    },
    "late_r": {
-    "top": 54.326315087026906,
-    "jg": 66.04900337292743,
-    "mid": 67.30476732978121,
-    "bot": 71.25854494353597,
-    "sup": 63.49782555916828
+    "top": 59.33809808257171,
+    "jg": 55.266659491682766,
+    "mid": 57.1516776331244,
+    "bot": 61.476840923784714,
+    "sup": 69.58508517070379
    },
    "con_b": 48.2,
    "lineup_b": {
@@ -6619,34 +6243,34 @@
    }
   },
   {
-   "blue": "emberfen_hounds",
-   "red": "ironquill_wolves",
-   "save_seed": 458038270,
-   "match_id": "H-B-2-embe-iron",
+   "blue": "stormvale_herons",
+   "red": "emberfen_hounds",
+   "save_seed": 409491194,
+   "match_id": "H-B-0-stor-embe",
    "full": true,
    "human": {
-    "0": "oriel",
-    "2": "fennimore",
+    "0": "cindrel",
+    "2": "tessarine",
     "4": [
-     "bot",
-     "dunmarrow"
+     "sup",
+     "orisande"
     ],
     "7": [
      "top",
-     "tuskal"
+     "dunmarrow"
     ],
     "8": [
-     "mid",
+     "bot",
      "gravenstone"
     ],
-    "11": "marrek",
+    "11": "maurelle",
     "13": [
-     "jg",
-     "skarrow"
+     "mid",
+     "ottomere"
     ],
     "14": [
-     "sup",
-     "veshra"
+     "jg",
+     "brannoch"
     ]
    },
    "log": [
@@ -6655,184 +6279,181 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "oriel"
+     "hero": "cindrel"
     },
     {
      "n": 1,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "corvane"
+     "hero": "tanglewick"
     },
     {
      "n": 2,
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "fennimore"
+     "hero": "tessarine"
     },
     {
      "n": 3,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "pellam"
+     "hero": "ellowen"
     },
     {
      "n": 4,
      "team": "B",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "dunmarrow"
+     "slot": "sup",
+     "hero": "orisande"
     },
     {
      "n": 5,
      "team": "R",
      "kind": "pick",
      "slot": "sup",
-     "hero": "tanglewick"
+     "hero": "corvane"
     },
     {
      "n": 6,
      "team": "R",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "quillith"
+     "slot": "bot",
+     "hero": "ketterick"
     },
     {
      "n": 7,
      "team": "B",
      "kind": "pick",
      "slot": "top",
-     "hero": "tuskal"
+     "hero": "dunmarrow"
     },
     {
      "n": 8,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
+     "slot": "bot",
      "hero": "gravenstone"
     },
     {
      "n": 9,
      "team": "R",
      "kind": "pick",
-     "slot": "top",
-     "hero": "wyldrim"
+     "slot": "jg",
+     "hero": "veshra"
     },
     {
      "n": 10,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "ellowen"
+     "hero": "pellam"
     },
     {
      "n": 11,
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "marrek"
+     "hero": "maurelle"
     },
     {
      "n": 12,
      "team": "R",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "dovrin"
+     "slot": "top",
+     "hero": "hegwin"
     },
     {
      "n": 13,
      "team": "B",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "skarrow"
+     "slot": "mid",
+     "hero": "ottomere"
     },
     {
      "n": 14,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "veshra"
+     "slot": "jg",
+     "hero": "brannoch"
     },
     {
      "n": 15,
      "team": "R",
      "kind": "pick",
      "slot": "mid",
-     "hero": "sootwing"
+     "hero": "lanthorn"
     }
    ],
-   "final": -0.4409407347782653,
-   "a_won": false,
+   "final": 0.14935348100977164,
+   "a_won": true,
    "comp_b": 0.08,
-   "comp_r": 0.08,
-   "style_b": "skirmish",
-   "style_r": "skirmish",
+   "comp_r": 0.020000000000000004,
+   "style_b": "dive",
+   "style_r": "dive",
    "lane_b": {},
-   "lane_r": {
-    "top": 0.1,
-    "mid": 0.1
-   },
+   "lane_r": {},
    "early_b": {
-    "top": 55.31620849472108,
-    "jg": 62.620044066949255,
-    "mid": 49.23436548496104,
-    "bot": 52.479224232663626,
-    "sup": 48.226785375654124
+    "top": 59.53309271459781,
+    "jg": 56.72976572076616,
+    "mid": 48.83675371841421,
+    "bot": 47.96719125066226,
+    "sup": 56.15622541665636
    },
    "late_r": {
-    "top": 39.156291244223745,
-    "jg": 39.96012638370692,
-    "mid": 31.93438104093963,
-    "bot": 39.891094746623054,
-    "sup": 37.32610465025645
+    "top": 54.954686723543446,
+    "jg": 59.9711360876714,
+    "mid": 60.16363882695899,
+    "bot": 67.02259362128379,
+    "sup": 57.64193500430106
    },
-   "con_b": 52.0,
+   "con_b": 53.4,
    "lineup_b": {
+    "top": "p072",
+    "jg": "p074",
+    "mid": "p075",
+    "bot": "p077",
+    "sup": "p080"
+   },
+   "lineup_r": {
     "top": "p061",
     "jg": "p064",
     "mid": "p065",
     "bot": "p067",
     "sup": "p069"
-   },
-   "lineup_r": {
-    "top": "p001",
-    "jg": "p004",
-    "mid": "p002",
-    "bot": "p007",
-    "sup": "p009"
    }
   },
   {
-   "blue": "emberfen_hounds",
-   "red": "ironquill_wolves",
-   "save_seed": 535175652,
-   "match_id": "H-R-0-embe-iron",
+   "blue": "saltmarrow_gulls",
+   "red": "mossgate_wardens",
+   "save_seed": 10608446,
+   "match_id": "H-B-1-salt-moss",
    "full": true,
    "human": {
-    "1": "brixley",
-    "3": "dunmarrow",
-    "5": [
-     "jg",
-     "veshra"
-    ],
-    "6": [
+    "0": "tuskal",
+    "2": "gravenstone",
+    "4": [
      "mid",
-     "tuskal"
+     "marrek"
     ],
-    "9": [
-     "bot",
-     "fennimore"
-    ],
-    "10": "tessarine",
-    "12": [
-     "sup",
-     "oriel"
-    ],
-    "15": [
+    "7": [
      "top",
-     "vellgrim"
+     "skarrow"
+    ],
+    "8": [
+     "bot",
+     "dunmarrow"
+    ],
+    "11": "nimbrel",
+    "13": [
+     "sup",
+     "pellam"
+    ],
+    "14": [
+     "jg",
+     "alderwyn"
     ]
    },
    "log": [
@@ -6841,141 +6462,320 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "tanglewick"
+     "hero": "tuskal"
     },
     {
      "n": 1,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "brixley"
+     "hero": "tanglewick"
     },
     {
      "n": 2,
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "dovrin"
+     "hero": "gravenstone"
     },
     {
      "n": 3,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "dunmarrow"
+     "hero": "ellowen"
     },
     {
      "n": 4,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "corvane"
+     "slot": "mid",
+     "hero": "marrek"
     },
     {
      "n": 5,
+     "team": "R",
+     "kind": "pick",
+     "slot": "top",
+     "hero": "ottomere"
+    },
+    {
+     "n": 6,
      "team": "R",
      "kind": "pick",
      "slot": "jg",
      "hero": "veshra"
     },
     {
-     "n": 6,
-     "team": "R",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "tuskal"
-    },
-    {
      "n": 7,
      "team": "B",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "sootwing"
+     "slot": "top",
+     "hero": "skarrow"
     },
     {
      "n": 8,
      "team": "B",
      "kind": "pick",
      "slot": "bot",
-     "hero": "ketterick"
+     "hero": "dunmarrow"
     },
     {
      "n": 9,
      "team": "R",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "fennimore"
+     "slot": "sup",
+     "hero": "corvane"
     },
     {
      "n": 10,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "tessarine"
+     "hero": "quillith"
     },
     {
      "n": 11,
      "team": "B",
      "kind": "ban",
      "slot": "",
+     "hero": "nimbrel"
+    },
+    {
+     "n": 12,
+     "team": "R",
+     "kind": "pick",
+     "slot": "bot",
      "hero": "jorreck"
+    },
+    {
+     "n": 13,
+     "team": "B",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "pellam"
+    },
+    {
+     "n": 14,
+     "team": "B",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "alderwyn"
+    },
+    {
+     "n": 15,
+     "team": "R",
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "dovrin"
+    }
+   ],
+   "final": -0.020764661103469334,
+   "a_won": false,
+   "comp_b": 0.08,
+   "comp_r": 0.12,
+   "style_b": "skirmish",
+   "style_r": "skirmish",
+   "lane_b": {},
+   "lane_r": {},
+   "early_b": {
+    "top": 72.35615910156935,
+    "jg": 58.5679864967169,
+    "mid": 52.96108997953235,
+    "bot": 55.37451705964243,
+    "sup": 56.026704841598
+   },
+   "late_r": {
+    "top": 47.60521426709349,
+    "jg": 53.808986729532045,
+    "mid": 44.40567243886259,
+    "bot": 48.92057655631158,
+    "sup": 53.792322046766046
+   },
+   "con_b": 66.0,
+   "lineup_b": {
+    "top": "p092",
+    "jg": "p093",
+    "mid": "p096",
+    "bot": "p097",
+    "sup": "p100"
+   },
+   "lineup_r": {
+    "top": "p042",
+    "jg": "p044",
+    "mid": "p046",
+    "bot": "p047",
+    "sup": "p049"
+   }
+  },
+  {
+   "blue": "emberfen_hounds",
+   "red": "mossgate_wardens",
+   "save_seed": 887058751,
+   "match_id": "H-B-2-embe-moss",
+   "full": true,
+   "human": {
+    "0": "wyncote",
+    "2": "marrek",
+    "4": [
+     "jg",
+     "wyldrim"
+    ],
+    "7": [
+     "bot",
+     "dusken"
+    ],
+    "8": [
+     "sup",
+     "dovrin"
+    ],
+    "11": "fennimore",
+    "13": [
+     "mid",
+     "cindrel"
+    ],
+    "14": [
+     "top",
+     "hegwin"
+    ]
+   },
+   "log": [
+    {
+     "n": 0,
+     "team": "B",
+     "kind": "ban",
+     "slot": "",
+     "hero": "wyncote"
+    },
+    {
+     "n": 1,
+     "team": "R",
+     "kind": "ban",
+     "slot": "",
+     "hero": "corvane"
+    },
+    {
+     "n": 2,
+     "team": "B",
+     "kind": "ban",
+     "slot": "",
+     "hero": "marrek"
+    },
+    {
+     "n": 3,
+     "team": "R",
+     "kind": "ban",
+     "slot": "",
+     "hero": "tanglewick"
+    },
+    {
+     "n": 4,
+     "team": "B",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "wyldrim"
+    },
+    {
+     "n": 5,
+     "team": "R",
+     "kind": "pick",
+     "slot": "top",
+     "hero": "ottomere"
+    },
+    {
+     "n": 6,
+     "team": "R",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "veshra"
+    },
+    {
+     "n": 7,
+     "team": "B",
+     "kind": "pick",
+     "slot": "bot",
+     "hero": "dusken"
+    },
+    {
+     "n": 8,
+     "team": "B",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "dovrin"
+    },
+    {
+     "n": 9,
+     "team": "R",
+     "kind": "pick",
+     "slot": "bot",
+     "hero": "jorreck"
+    },
+    {
+     "n": 10,
+     "team": "R",
+     "kind": "ban",
+     "slot": "",
+     "hero": "ellowen"
+    },
+    {
+     "n": 11,
+     "team": "B",
+     "kind": "ban",
+     "slot": "",
+     "hero": "fennimore"
     },
     {
      "n": 12,
      "team": "R",
      "kind": "pick",
      "slot": "sup",
-     "hero": "oriel"
+     "hero": "vellgrim"
     },
     {
      "n": 13,
+     "team": "B",
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "cindrel"
+    },
+    {
+     "n": 14,
      "team": "B",
      "kind": "pick",
      "slot": "top",
      "hero": "hegwin"
     },
     {
-     "n": 14,
-     "team": "B",
-     "kind": "pick",
-     "slot": "mid",
-     "hero": "ellowen"
-    },
-    {
      "n": 15,
      "team": "R",
      "kind": "pick",
-     "slot": "top",
-     "hero": "vellgrim"
+     "slot": "mid",
+     "hero": "embrel"
     }
    ],
-   "final": 0.1900078364367661,
-   "a_won": true,
-   "comp_b": 0.020000000000000004,
-   "comp_r": 0.08,
-   "style_b": "dive",
+   "final": -0.15107822291802198,
+   "a_won": false,
+   "comp_b": 0.04,
+   "comp_r": 0.15,
+   "style_b": "skirmish",
    "style_r": "skirmish",
    "lane_b": {
-    "top": 0.1,
-    "jg": 0.1,
-    "bot": 0.1
+    "top": 0.1
    },
-   "lane_r": {
-    "bot": 0.1
-   },
+   "lane_r": {},
    "early_b": {
     "top": 58.41647693172071,
-    "jg": 63.75700361243405,
-    "mid": 63.21508081471881,
-    "bot": 63.649448955714455,
-    "sup": 59.07727643650991
+    "jg": 67.8993761402642,
+    "mid": 55.159535831972825,
+    "bot": 53.46390584756026,
+    "sup": 46.71008982030602
    },
    "late_r": {
-    "top": 41.69396683690287,
-    "jg": 36.563990394523145,
-    "mid": 29.710251974580302,
-    "bot": 33.93400631902732,
-    "sup": 36.481080595093914
+    "top": 47.60521426709349,
+    "jg": 53.808986729532045,
+    "mid": 43.447346080892615,
+    "bot": 48.92057655631158,
+    "sup": 51.104690016610974
    },
    "con_b": 52.0,
    "lineup_b": {
@@ -6986,42 +6786,42 @@
     "sup": "p069"
    },
    "lineup_r": {
-    "top": "p001",
-    "jg": "p004",
-    "mid": "p002",
-    "bot": "p007",
-    "sup": "p009"
+    "top": "p042",
+    "jg": "p044",
+    "mid": "p046",
+    "bot": "p047",
+    "sup": "p049"
    }
   },
   {
-   "blue": "saltmarrow_gulls",
+   "blue": "duskwater_foxes",
    "red": "pinehollow_owls",
-   "save_seed": 269232591,
-   "match_id": "H-R-1-salt-pine",
+   "save_seed": 92640679,
+   "match_id": "H-R-0-dusk-pine",
    "full": true,
    "human": {
-    "1": "sootwing",
-    "3": "ottomere",
+    "1": "ketterick",
+    "3": "nimbrel",
     "5": [
-     "sup",
-     "harkin"
+     "top",
+     "veshra"
     ],
     "6": [
-     "top",
-     "brannoch"
+     "jg",
+     "lanthorn"
     ],
     "9": [
      "mid",
-     "fennimore"
+     "corvane"
     ],
-    "10": "embrel",
+    "10": "barrowick",
     "12": [
-     "jg",
-     "skarrow"
+     "bot",
+     "sootwing"
     ],
     "15": [
-     "bot",
-     "dunmarrow"
+     "sup",
+     "skarrow"
     ]
    },
    "log": [
@@ -7037,139 +6837,136 @@
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "sootwing"
+     "hero": "ketterick"
     },
     {
      "n": 2,
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "jorreck"
+     "hero": "tanglewick"
     },
     {
      "n": 3,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "ottomere"
+     "hero": "nimbrel"
     },
     {
      "n": 4,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
+     "slot": "jg",
      "hero": "quillith"
     },
     {
      "n": 5,
      "team": "R",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "harkin"
+     "slot": "top",
+     "hero": "veshra"
     },
     {
      "n": 6,
      "team": "R",
      "kind": "pick",
-     "slot": "top",
-     "hero": "brannoch"
+     "slot": "jg",
+     "hero": "lanthorn"
     },
     {
      "n": 7,
      "team": "B",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "dovrin"
+     "slot": "sup",
+     "hero": "alderwyn"
     },
     {
      "n": 8,
      "team": "B",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "wyldrim"
+     "slot": "top",
+     "hero": "gravenstone"
     },
     {
      "n": 9,
      "team": "R",
      "kind": "pick",
      "slot": "mid",
-     "hero": "fennimore"
+     "hero": "corvane"
     },
     {
      "n": 10,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "embrel"
+     "hero": "barrowick"
     },
     {
      "n": 11,
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "tanglewick"
+     "hero": "ellowen"
     },
     {
      "n": 12,
      "team": "R",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "skarrow"
+     "slot": "bot",
+     "hero": "sootwing"
     },
     {
      "n": 13,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "corvane"
+     "slot": "bot",
+     "hero": "pellam"
     },
     {
      "n": 14,
      "team": "B",
      "kind": "pick",
-     "slot": "top",
-     "hero": "barrowick"
+     "slot": "mid",
+     "hero": "maurelle"
     },
     {
      "n": 15,
      "team": "R",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "dunmarrow"
+     "slot": "sup",
+     "hero": "skarrow"
     }
    ],
-   "final": 0.08805878792826102,
+   "final": 0.4100736239020649,
    "a_won": true,
-   "comp_b": 0.06,
-   "comp_r": 0.12,
-   "style_b": "dive",
-   "style_r": "siege",
-   "lane_b": {
-    "top": 0.1,
-    "bot": 0.1
-   },
+   "comp_b": 0.08,
+   "comp_r": 0.08,
+   "style_b": "protect",
+   "style_r": "dive",
+   "lane_b": {},
    "lane_r": {},
    "early_b": {
-    "top": 73.64768322931424,
-    "jg": 74.68475539909535,
-    "mid": 67.79442208038327,
-    "bot": 68.09468931409462,
-    "sup": 74.66689018631698
+    "top": 45.12573650094208,
+    "jg": 42.96839861675495,
+    "mid": 40.517066037796965,
+    "bot": 35.95474967155899,
+    "sup": 44.72501603193789
    },
    "late_r": {
-    "top": 44.3765554937613,
-    "jg": 42.97669716022267,
-    "mid": 39.41048685203286,
-    "bot": 35.89715666685619,
-    "sup": 40.74819434923929
+    "top": 38.33763203386985,
+    "jg": 40.17141712630165,
+    "mid": 36.64599236104402,
+    "bot": 37.29021427501655,
+    "sup": 37.685933583260805
    },
-   "con_b": 66.0,
+   "con_b": 38.4,
    "lineup_b": {
-    "top": "p092",
-    "jg": "p093",
-    "mid": "p096",
-    "bot": "p097",
-    "sup": "p100"
+    "top": "p011",
+    "jg": "p013",
+    "mid": "p015",
+    "bot": "p017",
+    "sup": "p019"
    },
    "lineup_r": {
     "top": "p032",
@@ -7180,34 +6977,34 @@
    }
   },
   {
-   "blue": "mossgate_wardens",
-   "red": "gildmoor_raiders",
-   "save_seed": 760060217,
-   "match_id": "H-R-2-moss-gild",
+   "blue": "duskwater_foxes",
+   "red": "saltmarrow_gulls",
+   "save_seed": 181330622,
+   "match_id": "H-R-1-dusk-salt",
    "full": true,
    "human": {
-    "1": "orisande",
-    "3": "gravenstone",
+    "1": "brannoch",
+    "3": "tessarine",
     "5": [
-     "jg",
-     "oriel"
-    ],
-    "6": [
-     "top",
-     "tuskal"
-    ],
-    "9": [
      "bot",
      "harkin"
+    ],
+    "6": [
+     "mid",
+     "orisande"
+    ],
+    "9": [
+     "top",
+     "bastrel"
     ],
     "10": "barrowick",
     "12": [
      "sup",
-     "lanthorn"
+     "brixley"
     ],
     "15": [
-     "mid",
-     "alderwyn"
+     "jg",
+     "dunmarrow"
     ]
    },
    "log": [
@@ -7216,70 +7013,70 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "embrel"
+     "hero": "tanglewick"
     },
     {
      "n": 1,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "orisande"
+     "hero": "brannoch"
     },
     {
      "n": 2,
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "tanglewick"
+     "hero": "ellowen"
     },
     {
      "n": 3,
      "team": "R",
      "kind": "ban",
      "slot": "",
-     "hero": "gravenstone"
+     "hero": "tessarine"
     },
     {
      "n": 4,
      "team": "B",
      "kind": "pick",
-     "slot": "top",
-     "hero": "ottomere"
+     "slot": "jg",
+     "hero": "quillith"
     },
     {
      "n": 5,
      "team": "R",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "oriel"
+     "slot": "bot",
+     "hero": "harkin"
     },
     {
      "n": 6,
      "team": "R",
      "kind": "pick",
-     "slot": "top",
-     "hero": "tuskal"
+     "slot": "mid",
+     "hero": "orisande"
     },
     {
      "n": 7,
      "team": "B",
      "kind": "pick",
-     "slot": "jg",
-     "hero": "veshra"
+     "slot": "mid",
+     "hero": "maurelle"
     },
     {
      "n": 8,
      "team": "B",
      "kind": "pick",
-     "slot": "sup",
-     "hero": "corvane"
+     "slot": "bot",
+     "hero": "ketterick"
     },
     {
      "n": 9,
      "team": "R",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "harkin"
+     "slot": "top",
+     "hero": "bastrel"
     },
     {
      "n": 10,
@@ -7293,41 +7090,226 @@
      "team": "B",
      "kind": "ban",
      "slot": "",
-     "hero": "skarrow"
+     "hero": "wyldrim"
     },
     {
      "n": 12,
      "team": "R",
      "kind": "pick",
      "slot": "sup",
-     "hero": "lanthorn"
+     "hero": "brixley"
     },
     {
      "n": 13,
      "team": "B",
      "kind": "pick",
-     "slot": "bot",
-     "hero": "sparrowe"
+     "slot": "sup",
+     "hero": "alderwyn"
     },
     {
      "n": 14,
      "team": "B",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "dovrin"
+     "slot": "top",
+     "hero": "gravenstone"
     },
     {
      "n": 15,
      "team": "R",
      "kind": "pick",
-     "slot": "mid",
-     "hero": "alderwyn"
+     "slot": "jg",
+     "hero": "dunmarrow"
     }
    ],
-   "final": 0.04721739456964358,
+   "final": -0.3548517673822908,
+   "a_won": false,
+   "comp_b": 0.08,
+   "comp_r": 0.08,
+   "style_b": "skirmish",
+   "style_r": "dive",
+   "lane_b": {
+    "mid": 0.1
+   },
+   "lane_r": {},
+   "early_b": {
+    "top": 45.12573650094208,
+    "jg": 42.96839861675495,
+    "mid": 40.517066037796965,
+    "bot": 35.05652323199757,
+    "sup": 44.72501603193789
+   },
+   "late_r": {
+    "top": 59.53021942836308,
+    "jg": 54.4024113245659,
+    "mid": 70.85545472214527,
+    "bot": 72.1691219944619,
+    "sup": 60.29935734055137
+   },
+   "con_b": 38.4,
+   "lineup_b": {
+    "top": "p011",
+    "jg": "p013",
+    "mid": "p015",
+    "bot": "p017",
+    "sup": "p019"
+   },
+   "lineup_r": {
+    "top": "p092",
+    "jg": "p093",
+    "mid": "p096",
+    "bot": "p097",
+    "sup": "p100"
+   }
+  },
+  {
+   "blue": "stormvale_herons",
+   "red": "mossgate_wardens",
+   "save_seed": 520335699,
+   "match_id": "H-R-2-stor-moss",
+   "full": true,
+   "human": {
+    "1": "nimbrel",
+    "3": "hegwin",
+    "5": [
+     "top",
+     "ellowen"
+    ],
+    "6": [
+     "sup",
+     "tanglewick"
+    ],
+    "9": [
+     "mid",
+     "dovrin"
+    ],
+    "10": "brannoch",
+    "12": [
+     "jg",
+     "skarrow"
+    ],
+    "15": [
+     "bot",
+     "lanthorn"
+    ]
+   },
+   "log": [
+    {
+     "n": 0,
+     "team": "B",
+     "kind": "ban",
+     "slot": "",
+     "hero": "veshra"
+    },
+    {
+     "n": 1,
+     "team": "R",
+     "kind": "ban",
+     "slot": "",
+     "hero": "nimbrel"
+    },
+    {
+     "n": 2,
+     "team": "B",
+     "kind": "ban",
+     "slot": "",
+     "hero": "gravenstone"
+    },
+    {
+     "n": 3,
+     "team": "R",
+     "kind": "ban",
+     "slot": "",
+     "hero": "hegwin"
+    },
+    {
+     "n": 4,
+     "team": "B",
+     "kind": "pick",
+     "slot": "bot",
+     "hero": "ketterick"
+    },
+    {
+     "n": 5,
+     "team": "R",
+     "kind": "pick",
+     "slot": "top",
+     "hero": "ellowen"
+    },
+    {
+     "n": 6,
+     "team": "R",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "tanglewick"
+    },
+    {
+     "n": 7,
+     "team": "B",
+     "kind": "pick",
+     "slot": "top",
+     "hero": "ottomere"
+    },
+    {
+     "n": 8,
+     "team": "B",
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "quillith"
+    },
+    {
+     "n": 9,
+     "team": "R",
+     "kind": "pick",
+     "slot": "mid",
+     "hero": "dovrin"
+    },
+    {
+     "n": 10,
+     "team": "R",
+     "kind": "ban",
+     "slot": "",
+     "hero": "brannoch"
+    },
+    {
+     "n": 11,
+     "team": "B",
+     "kind": "ban",
+     "slot": "",
+     "hero": "corvane"
+    },
+    {
+     "n": 12,
+     "team": "R",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "skarrow"
+    },
+    {
+     "n": 13,
+     "team": "B",
+     "kind": "pick",
+     "slot": "sup",
+     "hero": "fennimore"
+    },
+    {
+     "n": 14,
+     "team": "B",
+     "kind": "pick",
+     "slot": "jg",
+     "hero": "wyldrim"
+    },
+    {
+     "n": 15,
+     "team": "R",
+     "kind": "pick",
+     "slot": "bot",
+     "hero": "lanthorn"
+    }
+   ],
+   "final": 0.729928530535713,
    "a_won": true,
    "comp_b": 0.12,
-   "comp_r": 0.08,
+   "comp_r": 0.04,
    "style_b": "dive",
    "style_r": "skirmish",
    "lane_b": {
@@ -7335,33 +7317,33 @@
    },
    "lane_r": {},
    "early_b": {
-    "top": 44.346023360998295,
-    "jg": 60.82413317155991,
-    "mid": 48.56636413343982,
-    "bot": 47.71317594760433,
-    "sup": 60.72432231052454
+    "top": 58.61648331155415,
+    "jg": 63.43986485394131,
+    "mid": 60.336704088639934,
+    "bot": 57.549656765819755,
+    "sup": 55.097358951304926
    },
    "late_r": {
-    "top": 40.731963709469234,
-    "jg": 32.948055004380706,
-    "mid": 37.30340481121366,
-    "bot": 44.53408937818982,
-    "sup": 42.4485708695464
+    "top": 36.49183520526283,
+    "jg": 48.07601202112072,
+    "mid": 44.40567243886259,
+    "bot": 40.19966046114713,
+    "sup": 54.20977375225683
    },
-   "con_b": 46.6,
+   "con_b": 53.4,
    "lineup_b": {
+    "top": "p072",
+    "jg": "p074",
+    "mid": "p075",
+    "bot": "p077",
+    "sup": "p080"
+   },
+   "lineup_r": {
     "top": "p042",
     "jg": "p044",
     "mid": "p046",
     "bot": "p047",
     "sup": "p049"
-   },
-   "lineup_r": {
-    "top": "p021",
-    "jg": "p023",
-    "mid": "p025",
-    "bot": "p028",
-    "sup": "p030"
    }
   }
  ]

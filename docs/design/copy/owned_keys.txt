@@ -1701,3 +1701,4 @@ report.plan.when.vs_protect
 report.plan.helped
 report.plan.hurt
 report.plan.none
+draft.coach_suggests_lane

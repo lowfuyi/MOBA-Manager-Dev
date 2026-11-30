@@ -43,3 +43,4 @@ One line per increment: time (SGT), what was done, gate result, commit. Founder'
 - 2026-11-27 18:30 SGT: M5 map layers (countdown rings, levels in Action, call words; labels batched). Fast gate ALL GREEN.
 - 2026-11-27 21:50 SGT: M6 tap sheets (hero and Teams); toasts without a button let taps through; run_tests catches a file stopped by a script error (opt-in finished flag). Fast gate ALL GREEN.
 - 2026-11-28 07:15 SGT: laptop restarted overnight again; R1 resumed from 70 of 150 saved chunks. M7 replay with a timeline (Watch replay at the end; scrub, pause, Done). Fast gate ALL GREEN.
+- 2026-11-30 11:30 SGT: laptop was off since 2026-11-28 evening; nothing was running (R1 and baseline had finished). Backups to E:. R2c draft rule and Coach lane label.

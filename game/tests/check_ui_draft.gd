@@ -237,6 +237,10 @@ func _build_and_fit(v: String) -> void:
 	await _until_mine(d, "pick")
 	ok(UI.plain(d.title_label.text) == UI.plain(Strings.t("draft.phase.pick")) and UI.plain(d.take_button.text) == UI.plain(Strings.t("draft.do_pick")), "build_draft_%s_pick: the heading says Pick phase and the button reads Pick" % v)
 	ok(d.last_label.visible and UI.plain(d.last_label.text) != "", "build_draft_%s_pick: a line says what the other team did last" % v)
+	var rec := d.draft.ai_choice()    # 0.12.3 R2c: the Coach names the lane, and it is the hero's first or second lane
+	var rh: Dictionary = d.draft.world.heroes[rec["hero"]]
+	ok(UI.plain(d.coach_label.text) == UI.plain(Strings.f("draft.coach_suggests_lane", {"hero": rh["name"], "lane": Strings.t("role.short." + String(rec["slot"]))}))
+			and d.draft.world.hero_fit(rh, String(rec["slot"])) >= 0.95, "build_draft_%s_pick: the Coach bar names the hero and its lane, one of its two lanes (%s)" % [v, UI.plain(d.coach_label.text)])
 	await _fit_state(d, v, "pick")
 	if v == "large":    # DECISIONS Q6-2 (a), 0.12.1: one-line lane rows, so the first hero row is whole above the fold
 		var one := true

@@ -171,11 +171,15 @@ def draft(lineups, meta, mseed, match_id, policies=None, order=None, human=None,
             base_prog = _progress(cur) if cur else 0.0
             best, best_v = None, None
             noise = stream.next_normal() * w["noise"]
+            # 0.12.3 R2c (Founder, 2026-11-27/28): the AI drafts a hero only into its first or second lane; any lane
+            # only when no open slot has such a hero left
+            own = any(hero_fit(HEROES[hid], s) >= 0.95 for s in SLOTS if s not in picks[team] for hid in avail)
             for s in SLOTS:
                 if s in picks[team]: continue
                 p = lineups[team][s]
                 for hid in avail:
                     h = HEROES[hid]
+                    if own and hero_fit(h, s) < 0.95: continue
                     famf = familiarity(p, hid) / 100.0 * hero_fit(h, s)
                     metaf = (meta[hid] - 0.97) / 0.06
                     comp = max(0.0, min(1.0, 0.5 + (0.1 / COMP.SYN_BONUS) * (_progress(cur + [h]) - base_prog)))

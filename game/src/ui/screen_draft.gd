@@ -545,7 +545,9 @@ func _refresh() -> void:
 	grid.modulate.a = 1.0 if mine else 0.5
 	if mine:
 		var rec := draft.ai_choice()
-		coach_label.text = UI.tidy(Strings.f("draft.coach_suggests_ban" if kind == "ban" else "draft.coach_suggests", {"hero": w.heroes[rec["hero"]]["name"]}))
+		var hn: String = w.heroes[rec["hero"]]["name"]    # a pick names the lane too (0.12.3 R2c: the Coach drafts first and second lanes only)
+		coach_label.text = UI.tidy(Strings.f("draft.coach_suggests_ban", {"hero": hn}) if kind == "ban" else
+				Strings.f("draft.coach_suggests_lane", {"hero": hn, "lane": Strings.t("role.short." + String(rec["slot"]))}))
 	else:
 		var team_club: String = game["blue"] if cur["team"] == "B" else game["red"]
 		turn_label.text = UI.tidy(Strings.f("draft.club_turn", {"club": App.gs.club_name(team_club), "what": Strings.t("draft.kind." + kind)}))

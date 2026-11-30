@@ -15,13 +15,15 @@ func run(check: Callable) -> void:
 	var cairn_games := 0
 	var chase_ok := true
 	var need := int(SimData.params()["decisive_kills"])
-	for i in 4:
-		var r := MatchRunner.auto(w, w.best_lineup(w.club_ids[i]), w.best_lineup(w.club_ids[i + 5]), meta, 8300 + i, "evlog:%d" % i, 3, {"B": "ai", "R": "ai"})
+	for i in 8:    # 8 games (was 4): after the 0.12.3 draft rule the first four have no fight of 3 kills or more
+		var r := MatchRunner.auto(w, w.best_lineup(w.club_ids[i]), w.best_lineup(w.club_ids[(i + 5) % w.club_ids.size()]), meta, 8300 + i, "evlog:%d" % i, 3, {"B": "ai", "R": "ai"})
 		var ev: Array = r["sim"]["log"]["ev"]
 		var cur := -1
 		var kills := 0
 		var flagged := {}
 		var counted := {}
+		var dec_game := 0
+		var cairn_game := false
 		for e in ev:
 			match String(e[1]):
 				"ward":
@@ -45,6 +47,7 @@ func run(check: Callable) -> void:
 					if String(e[2]) == "fight":
 						flagged[int(e[3])] = int(e[4])
 						dec_n += 1
+						dec_game += 1
 		for fid in counted:
 			var want: bool = int(counted[fid]) >= need
 			if want != flagged.has(fid):
@@ -58,6 +61,7 @@ func run(check: Callable) -> void:
 				reason = String(e3[3])
 		if reason == "cairn":
 			cairn_games += 1
+			cairn_game = true
 			var seen := false
 			for e2 in ev:
 				if String(e2[1]) == "decisive" and String(e2[2]) == "cairn":
@@ -65,7 +69,7 @@ func run(check: Callable) -> void:
 			cairn_ok = cairn_ok and seen
 		var pl := ArenaPlayer.build(r, "B")
 		var ch := ArenaChase.build(pl, null)
-		chase_ok = chase_ok and ch.from_flags == (dec_n > 0 or cairn_games > 0)
+		chase_ok = chase_ok and ch.from_flags == (dec_game > 0 or cairn_game)    # this game's flags (was the running totals)
 		for f in pl.fights:
 			chase_ok = chase_ok and (int(ch._fight_kills.get(int(f["id"]), 0)) >= ch.decisive_kills) == flagged.has(int(f["id"]))
 	check.call(wards > 0 and ward_ok, "event log: %d ward events each carry the warder's exact spot on the map" % wards)

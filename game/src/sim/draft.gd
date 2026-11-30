@@ -177,12 +177,24 @@ func _ai_pick(team: String, other: String, stream: Pcg32) -> Dictionary:
 	var best_hid := ""
 	var best_v := 0.0
 	var have := false
+	# 0.12.3 R2c (Founder, 2026-11-27/28): a hero only into its first or second lane; any lane only when no open slot has one
+	var own := false
+	for s in SLOTS:
+		if not picks[team].has(s):
+			for hid in avail:
+				if world.hero_fit(world.heroes[hid], s) >= 0.95:
+					own = true
+					break
+		if own:
+			break
 	for s in SLOTS:
 		if picks[team].has(s):
 			continue
 		var p: Dictionary = lineups[team][s]
 		for hid in avail:
 			var h: Dictionary = world.heroes[hid]
+			if own and world.hero_fit(h, s) < 0.95:
+				continue
 			var famf := world.familiarity(p, hid) / 100.0 * world.hero_fit(h, s)
 			var metaf := (float(meta[hid]) - 0.97) / 0.06
 			var with_h := cur.duplicate()
