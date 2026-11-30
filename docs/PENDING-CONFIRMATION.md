@@ -35,6 +35,7 @@ started. Each item: why it waits, the options, and the Producer's recommendation
 | Per-player gold in the game log | The lane gold sheet (R4 2.3) needs gold per player over time; the log has team gold only. Adding it is an additive log field written by `src/sim/`, so the golden vectors' log hash changes: outside the R2 approval | Approve with the next simulation change, or drop the lane gold idea | Approve together with the next approved sim change, so the golden vectors are re-recorded once |
 | R2b second lane: ANSWERED 2026-11-30 (option A; DECISIONS H-17) | - | - | - |
 | R2a: soften the jungle-to-Bot bonus at high Lane aggression | Approved in G-1 if R1 still showed it above +3; R1 shows +4.7. Your 2026-11-30 list (draft rule, R2b, the 40,000-game re-record, commit) does not name it, so it is parked | Do it now (its own commit and measurement before 0.12.3), or leave it for a later release | Do it now: it is the one Game Plan setting still clearly above +3 |
+| R2b Embrel still out after option A (DECISIONS H-19) | One number moves both lanes; after try 2 Embrel is Top 59.5%, Mid 41.4% (18 points apart) | D: lane-specific numbers for Embrel (a new kind of sim change, outside the approval), or a small kit change, or leave it | D for Embrel only, measured the same way; or leave it until testers have played 0.12.3 |
 
 ## 4. Raised in the Match Day run (queue `docs/design/QUEUE-MATCH-DAY.md`)
 

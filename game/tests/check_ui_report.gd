@@ -276,7 +276,7 @@ func _plan_card() -> void:
 	sw["g"] = 100
 	ps["triggers"] = [{"when": "behind_early", "plan": sw}, {"when": "ahead_early", "plan": sw.duplicate()}]
 	var seen_switch := false
-	for i in 4:
+	for i in 8:    # up to 8 games (was 4): with the 0.12.3 numbers the first four close without an early lead big enough to switch
 		var rr := await _play()
 		if rr == null:
 			break

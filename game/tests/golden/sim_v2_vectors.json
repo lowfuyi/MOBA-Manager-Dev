@@ -26,21 +26,21 @@
    },
    "expect": {
     "blue_won": false,
-    "events": 2052,
+    "events": 1731,
     "gold": {
-     "B": 27061,
-     "R": 33783
+     "B": 26234,
+     "R": 33102
     },
     "id": "g00",
     "kills": {
-     "B": 7,
-     "R": 25
+     "B": 5,
+     "R": 21
     },
-    "len_s": 870,
-    "log_sha256": "6c450bff4af070b9ffbd1c6f823f420fa623ad4030cdceb638e701f06fee537c",
+    "len_s": 828,
+    "log_sha256": "22eb8ad05cb1a06ad747c9f67b3e95925b47411c0f414d38f68dc00f72b8e265",
     "towers": {
      "B": 0,
-     "R": 5
+     "R": 4
     }
    }
   },
@@ -114,20 +114,20 @@
    },
    "expect": {
     "blue_won": true,
-    "events": 3014,
+    "events": 2654,
     "gold": {
-     "B": 37233,
-     "R": 36630
+     "B": 35776,
+     "R": 35099
     },
     "id": "g02",
     "kills": {
-     "B": 27,
-     "R": 12
+     "B": 23,
+     "R": 9
     },
-    "len_s": 1108,
-    "log_sha256": "11c608fbbcb785b1cab32b7583ef9af962887506c368b217a88e84f0b92eae3f",
+    "len_s": 1100,
+    "log_sha256": "af6d5d4a8efac85e5a9d6b6f095418d232a1eb9065cad898ba17d19fca40c5c5",
     "towers": {
-     "B": 3,
+     "B": 2,
      "R": 4
     }
    }
@@ -169,7 +169,7 @@
      "R": 5
     },
     "len_s": 856,
-    "log_sha256": "71c6ea3ee6d09864176a8d52c2b61bc4a77e65f0306b038988cab51035078778",
+    "log_sha256": "b194435b0a49eda23c44aea66303d8e87ccdd0a3124a44d8ac7c819268d54466",
     "towers": {
      "B": 3,
      "R": 3
@@ -202,21 +202,21 @@
    },
    "expect": {
     "blue_won": false,
-    "events": 2577,
+    "events": 1802,
     "gold": {
-     "B": 33827,
-     "R": 35261
+     "B": 28806,
+     "R": 29446
     },
     "id": "g04",
     "kills": {
-     "B": 22,
-     "R": 19
+     "B": 14,
+     "R": 12
     },
-    "len_s": 1062,
-    "log_sha256": "1e6ed484cb1eb222d7e4e7d1cf62e0f2725febfc3a47f21a4dfb61aac4da61bd",
+    "len_s": 876,
+    "log_sha256": "897c0ffaf575231fe67738cf9df496e05664d305ab341894e56cdab014efb817",
     "towers": {
-     "B": 3,
-     "R": 4
+     "B": 2,
+     "R": 5
     }
    }
   },
@@ -290,20 +290,20 @@
    },
    "expect": {
     "blue_won": true,
-    "events": 2133,
+    "events": 2051,
     "gold": {
-     "B": 30342,
-     "R": 27747
+     "B": 35322,
+     "R": 35593
     },
     "id": "g06",
     "kills": {
-     "B": 16,
-     "R": 10
+     "B": 23,
+     "R": 13
     },
-    "len_s": 904,
-    "log_sha256": "6b4196ecc98b86d6d046e4f8c375303fa3ed8b6ebea04715d1b7f187c421589b",
+    "len_s": 950,
+    "log_sha256": "c3d58ac65dfee44c04bda591b04d1f6e67aa41e259d90ddf9e6167620439a38c",
     "towers": {
-     "B": 2,
+     "B": 5,
      "R": 3
     }
    }
@@ -334,21 +334,21 @@
    },
    "expect": {
     "blue_won": false,
-    "events": 1601,
+    "events": 1742,
     "gold": {
-     "B": 28512,
-     "R": 30144
+     "B": 28870,
+     "R": 30999
     },
     "id": "g07",
     "kills": {
-     "B": 12,
-     "R": 16
+     "B": 8,
+     "R": 14
     },
-    "len_s": 812,
-    "log_sha256": "9b1485c38c5d1ff2c9bc9c9dcefe3a9eabb92b86326c95ff8cb3a5a8258bd260",
+    "len_s": 864,
+    "log_sha256": "fa2bca8d68e460bd7ccfbcbd75fff3c8fcbaf1fa57c7d5ac45d97c4fdc9cdfe8",
     "towers": {
-     "B": 4,
-     "R": 4
+     "B": 2,
+     "R": 5
     }
    }
   },
@@ -378,21 +378,21 @@
    },
    "expect": {
     "blue_won": false,
-    "events": 2241,
+    "events": 2603,
     "gold": {
-     "B": 31201,
-     "R": 33826
+     "B": 33035,
+     "R": 34845
     },
     "id": "g08",
     "kills": {
-     "B": 13,
-     "R": 14
+     "B": 16,
+     "R": 12
     },
-    "len_s": 1020,
-    "log_sha256": "4e7b55bc31c64a880148cde23f9c10ff0a4ec206ad9bdbda8f933ece48188bec",
+    "len_s": 1070,
+    "log_sha256": "12b93a53dc072433955229d5d62206176d560a900863d31de1c5d1e19d7b4249",
     "towers": {
-     "B": 3,
-     "R": 2
+     "B": 4,
+     "R": 4
     }
    }
   },
@@ -466,21 +466,21 @@
    },
    "expect": {
     "blue_won": true,
-    "events": 1661,
+    "events": 2014,
     "gold": {
-     "B": 30428,
-     "R": 22443
+     "B": 36471,
+     "R": 29696
     },
     "id": "g10",
     "kills": {
-     "B": 21,
-     "R": 4
+     "B": 22,
+     "R": 3
     },
-    "len_s": 786,
-    "log_sha256": "fb5c1bc2df88e161837a7b2d24515826ddcc2124627fec202742c2c2d50a5182",
+    "len_s": 964,
+    "log_sha256": "40fe6d10e12e44b434c1b4f81ee84fc51aaade72121cca2fa3de3dd0fbb7d15d",
     "towers": {
-     "B": 4,
-     "R": 1
+     "B": 6,
+     "R": 2
     }
    }
   },
@@ -510,18 +510,18 @@
    },
    "expect": {
     "blue_won": true,
-    "events": 1472,
+    "events": 1494,
     "gold": {
-     "B": 28342,
-     "R": 28119
+     "B": 28384,
+     "R": 27556
     },
     "id": "g11",
     "kills": {
      "B": 11,
-     "R": 12
+     "R": 11
     },
     "len_s": 836,
-    "log_sha256": "2e13f3811e16097d3f67c69fa7ba45b6ecc9ad53d9c35ef21197d91ce9a89d31",
+    "log_sha256": "4c8692630ff47d3961f46395dee1cb8c7f31881c67d0a039495abca8d3e15b0e",
     "towers": {
      "B": 3,
      "R": 4
@@ -554,21 +554,21 @@
    },
    "expect": {
     "blue_won": false,
-    "events": 2548,
+    "events": 1831,
     "gold": {
-     "B": 33985,
-     "R": 35694
+     "B": 27582,
+     "R": 29626
     },
     "id": "g12",
     "kills": {
-     "B": 12,
-     "R": 13
+     "B": 11,
+     "R": 18
     },
-    "len_s": 1054,
-    "log_sha256": "3ef9c83b88cf0df95da7526998bc4b28de798318aafbd65c63fc8b187f50ef5d",
+    "len_s": 830,
+    "log_sha256": "924f0eb192e9cd73bb2f08f80047cb3c842c46e5743dd7f9b53c8cf27bbc0572",
     "towers": {
-     "B": 4,
-     "R": 3
+     "B": 1,
+     "R": 2
     }
    }
   },
@@ -642,20 +642,20 @@
    },
    "expect": {
     "blue_won": false,
-    "events": 1942,
+    "events": 1665,
     "gold": {
-     "B": 30048,
-     "R": 29709
+     "B": 27703,
+     "R": 27050
     },
     "id": "g14",
     "kills": {
      "B": 13,
-     "R": 12
+     "R": 7
     },
-    "len_s": 896,
-    "log_sha256": "b0196103bbbda6a3ba5df1323436bce9802264786de85a59e230051d0310a751",
+    "len_s": 814,
+    "log_sha256": "d5a6669a9b448518b02bc8826177cd8b65ed98406c6c8c4708014404f114baf4",
     "towers": {
-     "B": 3,
+     "B": 2,
      "R": 2
     }
    }
@@ -685,22 +685,22 @@
     "val": -100
    },
    "expect": {
-    "blue_won": false,
-    "events": 1736,
+    "blue_won": true,
+    "events": 1955,
     "gold": {
-     "B": 28076,
-     "R": 28215
+     "B": 32682,
+     "R": 28794
     },
     "id": "g15",
     "kills": {
-     "B": 8,
-     "R": 9
+     "B": 20,
+     "R": 8
     },
-    "len_s": 830,
-    "log_sha256": "483b52aa8e39c9ed6413a81600b7c3648184d25ccd9c82d4d3cc50d837d4eec7",
+    "len_s": 862,
+    "log_sha256": "6b0831ac7e4442e104fafb136719586cd45d90cfb510fc54439e38b5dbaef415",
     "towers": {
-     "B": 3,
-     "R": 4
+     "B": 5,
+     "R": 3
     }
    }
   },
@@ -730,20 +730,20 @@
    },
    "expect": {
     "blue_won": true,
-    "events": 1722,
+    "events": 1941,
     "gold": {
-     "B": 31555,
-     "R": 30355
+     "B": 33462,
+     "R": 29816
     },
     "id": "g16",
     "kills": {
-     "B": 14,
-     "R": 10
+     "B": 21,
+     "R": 8
     },
-    "len_s": 858,
-    "log_sha256": "0a2cebc19fa742845b611b14c3c2abd9dc72b43a51fb7dab0549580b8fa5e471",
+    "len_s": 888,
+    "log_sha256": "de0172838a49e4038c3ab4bf83a13d52b2d04065d377195aac5a41988a53c162",
     "towers": {
-     "B": 5,
+     "B": 6,
      "R": 1
     }
    }
@@ -818,20 +818,20 @@
    },
    "expect": {
     "blue_won": false,
-    "events": 2766,
+    "events": 1831,
     "gold": {
-     "B": 32362,
-     "R": 32686
+     "B": 28023,
+     "R": 27310
     },
     "id": "g18",
     "kills": {
-     "B": 25,
-     "R": 8
+     "B": 14,
+     "R": 9
     },
-    "len_s": 968,
-    "log_sha256": "df6423ebe40e621e81d393120fe0903d864ea76f5ddd02ad4323d3974c5d2270",
+    "len_s": 838,
+    "log_sha256": "0f33fb74aa665437f83b909602f206e42e3282c5c19ff3c044fe7a1d6669d14c",
     "towers": {
-     "B": 4,
+     "B": 2,
      "R": 2
     }
    }
@@ -861,22 +861,22 @@
     "val": -100
    },
    "expect": {
-    "blue_won": true,
-    "events": 1536,
+    "blue_won": false,
+    "events": 2221,
     "gold": {
-     "B": 31214,
-     "R": 26247
+     "B": 34908,
+     "R": 33715
     },
     "id": "g19",
     "kills": {
-     "B": 11,
-     "R": 3
+     "B": 9,
+     "R": 8
     },
-    "len_s": 864,
-    "log_sha256": "873ac54bee4f1ac390460a353d381782a57a32f7b9d3e7de17415ecf03d1a98e",
+    "len_s": 1050,
+    "log_sha256": "8187c3d12958751c06f1c39df007276f09ba8b1b5dc42f892b1b03a352fc64b3",
     "towers": {
-     "B": 5,
-     "R": 1
+     "B": 6,
+     "R": 3
     }
    }
   },
@@ -905,22 +905,22 @@
     "val": 100
    },
    "expect": {
-    "blue_won": false,
-    "events": 1777,
+    "blue_won": true,
+    "events": 1772,
     "gold": {
-     "B": 25932,
-     "R": 29301
+     "B": 25872,
+     "R": 19694
     },
     "id": "g20",
     "kills": {
-     "B": 10,
-     "R": 15
+     "B": 18,
+     "R": 2
     },
-    "len_s": 828,
-    "log_sha256": "2b2d8f32ff11606b16552615385627fa3c1e7f480846d95055257059e4739656",
+    "len_s": 718,
+    "log_sha256": "0081b3b1431ee52d4c333c4412b901dbf0300b4ba2407ef82b9aa8693ca20cac",
     "towers": {
      "B": 3,
-     "R": 2
+     "R": 1
     }
    }
   },
@@ -994,21 +994,21 @@
    },
    "expect": {
     "blue_won": true,
-    "events": 2162,
+    "events": 1822,
     "gold": {
-     "B": 33586,
-     "R": 32556
+     "B": 33651,
+     "R": 29767
     },
     "id": "g22",
     "kills": {
-     "B": 21,
+     "B": 18,
      "R": 9
     },
-    "len_s": 896,
-    "log_sha256": "a496958d758c23efcd38e1e65e70ab1ca1b25e20f3eb12cb024737b4d75cd1d1",
+    "len_s": 814,
+    "log_sha256": "d0323486a7df15669bd04adc0fb07127c95cd7d3ffecd2464a813230ff1f2e7f",
     "towers": {
-     "B": 3,
-     "R": 2
+     "B": 5,
+     "R": 1
     }
    }
   },
@@ -1038,21 +1038,21 @@
    },
    "expect": {
     "blue_won": true,
-    "events": 1634,
+    "events": 1594,
     "gold": {
-     "B": 25491,
-     "R": 22501
+     "B": 27365,
+     "R": 25254
     },
     "id": "g23",
     "kills": {
-     "B": 14,
-     "R": 5
+     "B": 9,
+     "R": 6
     },
-    "len_s": 728,
-    "log_sha256": "9f7a57903d24164fb407bc02a47fb7844e5aa1cdf17c0564dfba0f0d099486d3",
+    "len_s": 780,
+    "log_sha256": "2c9ba93dd863183988f4f702bb794565e0afdffb2dfc7b48a871524d444cc30d",
     "towers": {
      "B": 2,
-     "R": 2
+     "R": 1
     }
    }
   }
